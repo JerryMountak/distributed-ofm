@@ -1,5 +1,5 @@
 {
-  "_comment": "Deployment check (docs/deployment.md), not an experiment setting: a low rate and a drop at t_c = 120 s so the round at 120 s drains during the drop.",
+  "_comment": "Deployment check, not an experiment setting: a low rate and a drop at t_c = 120 s so the round at 120 s drains during the drop.",
   "window_s": 60,
   "edge_check_interval_s": 15,
   "routine_interval_s": 60,

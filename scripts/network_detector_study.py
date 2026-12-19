@@ -1,4 +1,4 @@
-"""Network-family detector study (docs/edge_detector.md; criteria fixed before the run).
+"""Network-family detector study (criteria fixed before the run).
 
   python -m scripts.network_detector_study
 

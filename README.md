@@ -30,7 +30,7 @@ replies, then routine data. The cloud model detects anomalies, classifies
 the fault and ranks services by root-cause score; items it did not get fresh
 are reused with their age.
 
-[docs/architecture.md](docs/architecture.md) describes every rule in detail.
+The paper describes the design and every rule in detail.
 
 ## Repository
 
@@ -109,8 +109,10 @@ the release archive `runs.tar.gz`; unpack it in the repository root.
    python -m scripts.select_uncertain --config configs/train_dofm.json
    python -m scripts.select_level                                  # level cap, fixed levels
    ```
-4. **Experiments** on the two-machine deployment
-   ([docs/deployment.md](docs/deployment.md), [docs/experiments.md](docs/experiments.md)):
+4. **Experiments** on the two-machine deployment: relay and edge nodes on an
+   edge host, the cloud on a second host (`scripts/run_deployment.py`;
+   `--mode local` runs every process on one host). Arms and experiments are in
+   `configs/experiments.json`:
    ```bash
    python -m scripts.run_experiment run exp2_capacity --split validation
    python -m scripts.run_experiment report exp2_capacity --split validation
@@ -120,11 +122,3 @@ the release archive `runs.tar.gz`; unpack it in the repository root.
    python -m scripts.plot_results
    python -m scripts.plot_incident runs/arms/incident/test/e8_i3_o0 --out results/figures/exp1_incident.pdf --short-labels
    ```
-
-## Documentation
-
-- [docs/architecture.md](docs/architecture.md): mechanisms, messages, controller, escalation and evaluation rules
-- [docs/models.md](docs/models.md): edge items, the edge/cloud model, training and validation
-- [docs/edge_detector.md](docs/edge_detector.md): the local detector and the network-fault study
-- [docs/deployment.md](docs/deployment.md): processes, machines, shaped uplink, checks
-- [docs/experiments.md](docs/experiments.md): protocol, settings, how to run, run record
