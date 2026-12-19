@@ -1,0 +1,19 @@
+# One image for relay, cloud and edge processes. Built on the edge host by
+# `scripts/run_deployment.py --mode remote` (docker build -f deploy/Containerfile -t dofm:<commit> .).
+FROM docker.io/library/python:3.14-slim
+WORKDIR /app
+# Edge encoders for live items, at the revisions pinned in runtime/models.py.
+# Before the source, so source changes do not download them again.
+ENV HF_HOME=/opt/hf
+RUN pip install --no-cache-dir huggingface_hub \
+ && python -c "from huggingface_hub import snapshot_download as get; \
+get('paris-noah/Mantis-8M', revision='bc7d5ab40c02133386a28e2c127f35c17c86901d', allow_patterns=['config.json', 'model.safetensors']); \
+get('sentence-transformers/all-MiniLM-L6-v2', revision='1110a243fdf4706b3f48f1d95db1a4f5529b4d41', \
+    allow_patterns=['*.json', '*.txt', 'model.safetensors', '1_Pooling/*'])" \
+ && chmod -R a+rX /opt/hf
+ENV HF_HUB_OFFLINE=1
+COPY pyproject.toml README.md deploy/constraints.txt ./
+COPY src ./src
+# CPU-only torch keeps the image free of CUDA libraries. Constraints: same packages in every rebuild.
+RUN pip install --no-cache-dir --extra-index-url https://download.pytorch.org/whl/cpu -c constraints.txt .
+ENTRYPOINT ["python", "-m", "distributed_ofm.runtime.main"]

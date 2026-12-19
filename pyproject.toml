@@ -1,0 +1,28 @@
+[project]
+name = "distributed-ofm"
+version = "0.1.0"
+description = "Distributed observability inference across edge and cloud nodes"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "mantis-tsfm>=0.2.0",          # Mantis-8M time-series backbone (metric encoder)
+    "sentence-transformers>=5.2.0", # all-MiniLM-L6-v2 (log encoder)
+    "torch>=2.10.0",
+    "numpy>=2.4.1",
+    "scikit-learn>=1.5",           # edge detector, metrics
+    "matplotlib>=3.10.8",          # figures
+    "tqdm>=4.66",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["distributed_ofm*"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

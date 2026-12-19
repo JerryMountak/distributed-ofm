@@ -1,0 +1,204 @@
+{
+  "validation_episodes": [
+    11,
+    13,
+    14,
+    17
+  ],
+  "normal_hours": 2.6625,
+  "false_alarm_ticks_per_hour": {
+    "cpu": 0.7511737089201878,
+    "network": 27.04225352112676,
+    "combined": 27.417840375586852
+  },
+  "notices_per_normal_hour": {
+    "cpu": 0.0,
+    "network": 3.004694835680751,
+    "combined": 3.004694835680751
+  },
+  "network_alarm_runs_without_own_fault": 25,
+  "per_type": {
+    "cpu_load": {
+      "service": {
+        "periods": 9,
+        "alarmed": 9,
+        "within_60s": 6,
+        "delay_s": {
+          "median": 24.26390504837036,
+          "min": 16.773991107940674,
+          "max": 72.15330410003662
+        }
+      },
+      "service_notice": {
+        "periods": 9,
+        "alarmed": 9,
+        "within_60s": 6,
+        "delay_s": {
+          "median": 24.26390504837036,
+          "min": 16.773991107940674,
+          "max": 72.15330410003662
+        }
+      },
+      "any_service": {
+        "periods": 9,
+        "alarmed": 9,
+        "within_60s": 6,
+        "delay_s": {
+          "median": 17.54013705253601,
+          "min": 1.7739911079406738,
+          "max": 72.15330410003662
+        }
+      },
+      "cpu_detector": {
+        "periods": 9,
+        "alarmed": 9,
+        "within_60s": 6,
+        "delay_s": {
+          "median": 24.26390504837036,
+          "min": 16.773991107940674,
+          "max": 72.15330410003662
+        }
+      }
+    },
+    "network_delay": {
+      "service": {
+        "periods": 9,
+        "alarmed": 9,
+        "within_60s": 9,
+        "delay_s": {
+          "median": 2.9056921005249023,
+          "min": 0.014364004135131836,
+          "max": 14.260092973709106
+        }
+      },
+      "service_notice": {
+        "periods": 9,
+        "alarmed": 2,
+        "within_60s": 2,
+        "delay_s": {
+          "median": 1.9865885972976685,
+          "min": 1.0674850940704346,
+          "max": 2.9056921005249023
+        }
+      },
+      "any_service": {
+        "periods": 9,
+        "alarmed": 9,
+        "within_60s": 9,
+        "delay_s": {
+          "median": 2.9056921005249023,
+          "min": 0.014364004135131836,
+          "max": 14.260092973709106
+        }
+      },
+      "cpu_detector": {
+        "periods": 9,
+        "alarmed": 0,
+        "within_60s": 0,
+        "delay_s": null
+      }
+    },
+    "network_loss": {
+      "service": {
+        "periods": 9,
+        "alarmed": 5,
+        "within_60s": 4,
+        "delay_s": {
+          "median": 10.613996028900146,
+          "min": 3.280095100402832,
+          "max": 72.53721904754639
+        }
+      },
+      "service_notice": {
+        "periods": 9,
+        "alarmed": 1,
+        "within_60s": 0,
+        "delay_s": {
+          "median": 72.53721904754639,
+          "min": 72.53721904754639,
+          "max": 72.53721904754639
+        }
+      },
+      "any_service": {
+        "periods": 9,
+        "alarmed": 8,
+        "within_60s": 6,
+        "delay_s": {
+          "median": 11.16318154335022,
+          "min": 3.280095100402832,
+          "max": 379.0745871067047
+        }
+      },
+      "cpu_detector": {
+        "periods": 9,
+        "alarmed": 0,
+        "within_60s": 0,
+        "delay_s": null
+      }
+    }
+  },
+  "network_manifest": {
+    "alarm_config": {
+      "hi_percentile": 99.5,
+      "lo_percentile": 90.0,
+      "k": 3,
+      "n": 5,
+      "alpha": 0.5,
+      "hi_floor": 0.5,
+      "lo_floor": 0.25
+    },
+    "alarm_selection": {
+      "cap_per_1000_all_normal_ticks": 8.333333333333334,
+      "cap_met": false,
+      "selected_metrics": {
+        "periods": 42,
+        "lenient": 26,
+        "strict": 14,
+        "ttfa_mean_ticks": 2.8846153846153846,
+        "all_normal_false_per_1000": 91.82530795072789
+      }
+    },
+    "validation": {
+      "episodes": [
+        11,
+        13,
+        14,
+        17
+      ],
+      "in_scope_periods": 18,
+      "detected_lenient": 14,
+      "detected_strict": 3,
+      "first_alarm_mean_s": 4.285714285714286,
+      "false_alarm_ticks_per_hour_all_normal": 27.04225352112676,
+      "healthy_service_windows_declared": 0.008150129566162333,
+      "healthy_service_windows": 47852,
+      "faulty_service_windows_missed": 0.45454545454545453,
+      "faulty_service_windows": 792
+    }
+  },
+  "rules": {
+    "1_cpu_detector_unchanged": {
+      "episodes": [
+        11,
+        13,
+        14,
+        17
+      ],
+      "in_scope_periods": 9,
+      "detected_lenient": 9,
+      "detected_strict": 9,
+      "first_alarm_mean_s": 15.0,
+      "false_alarm_ticks_per_hour_all_normal": 0.7511737089201878,
+      "healthy_service_windows_declared": 0.0,
+      "healthy_service_windows": 47802,
+      "faulty_service_windows_missed": 0.023255813953488372,
+      "faulty_service_windows": 387
+    },
+    "2_combined_false_alarm_ticks_per_hour": 27.417840375586852,
+    "2_pass": false,
+    "3_network_share_within_60s": 0.7222222222222222,
+    "3_pass": true,
+    "3_with_notice_share_within_60s": 0.1111111111111111
+  },
+  "adopt": false
+}

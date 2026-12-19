@@ -1,0 +1,14 @@
+{
+  "_comment": "Deployment check (docs/deployment.md), not an experiment setting: a low rate and a drop at t_c = 120 s so the round at 120 s drains during the drop.",
+  "window_s": 60,
+  "edge_check_interval_s": 15,
+  "routine_interval_s": 60,
+  "round_deadline_fraction": 0.5,
+  "edge_nodes": 3,
+  "budget": {
+    "rate_bytes_per_s": 20000,
+    "drop": {"start_s": 120, "depth": 0.5, "duration_s": 30}
+  },
+  "queue_order": ["alarm", "escalation", "routine"],
+  "seeds": [42]
+}

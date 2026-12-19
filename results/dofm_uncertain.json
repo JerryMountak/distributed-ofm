@@ -1,0 +1,11 @@
+{
+  "uncertain_threshold": 0.28078407049179077,
+  "false_escalations_per_hour_cap": 3.0,
+  "routine_interval_s": 60,
+  "model": "results/dofm_model.pt",
+  "validation_windows": 1818,
+  "healthy_declared_anomalous": 0.06259780907668232,
+  "healthy_uncertain": 0.048513302034428794,
+  "faulty_missed": 0.15436810856658184,
+  "faulty_missed_but_uncertain": 0.03307888040712468
+}

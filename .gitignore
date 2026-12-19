@@ -1,0 +1,45 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Datasets
+data/datasets/
+data/embeddings/
+data/features/
+# Outputs. Tracked: trained models, selection and validation outputs,
+# experiment reports and figures. Everything else is regenerated or local.
+results/*
+!results/dofm_model.pt
+!results/dofm_validation.json
+!results/dofm_uncertain.json
+!results/edge_detector_s15.joblib
+!results/edge_detector_s15.manifest.json
+!results/edge_detector_diagnostics.json
+!results/ofm_reference.pt
+!results/eadro/
+!results/data_checks.json
+!results/network_detector_study.json
+!results/experiments/
+results/experiments/*_dryrun.json
+!results/figures/
+results/figures/pre_6s/
+
+# Deployment run directories. Tracked (added with `git add -f`): the run logs
+# the figures and tables read, i.e. the Exp 1 incident run and the cloud logs
+# of the Exp 4 runs. All experiment runs are in the release archive.
+runs/
+
+# Private planning notes, the paper draft and local agent instructions (not part of the project)
+paper/
+notes/
+CLAUDE.md
+AGENTS.md
+.github/instructions/
+.claude/

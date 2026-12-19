@@ -1,0 +1,43 @@
+{
+  "mode": "remote",
+  "edge_host": "toshinori",
+  "image": "dofm:4f1d5b5",
+  "commit": "4f1d5b539aff81bdb67b1dbfec91a214bbc42eb8",
+  "cpusets": {
+    "relay": "0-1",
+    "edge0": "2-3",
+    "edge1": "4-5",
+    "edge2": "6-7"
+  },
+  "clock_start": {
+    "offset_ms": 0.3,
+    "rtt_ms": 4.1
+  },
+  "clock_end": {
+    "offset_ms": 2.3,
+    "rtt_ms": 4.6
+  },
+  "edge_host_info": {
+    "cpu": "Intel(R) Core(TM) i7-8559U CPU @ 2.70GHz",
+    "cpus": 8,
+    "load_1_5_15": [
+      0.12,
+      0.47,
+      0.62
+    ],
+    "load_end": [
+      0.54,
+      0.43,
+      0.54
+    ]
+  },
+  "cloud_host_info": {
+    "cpu": "Intel(R) Core(TM) Ultra 7 258V",
+    "cpus": 8,
+    "load_1_5_15": [
+      0.77,
+      1.18,
+      0.83
+    ]
+  }
+}

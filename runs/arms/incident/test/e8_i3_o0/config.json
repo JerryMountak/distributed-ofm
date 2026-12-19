@@ -1,0 +1,34 @@
+{
+  "_comment": "Exp 5: ample -> limited (30000 -> 20 B/s) at t_c = 95 s (after the first round at 90 s, before t_f = 101.8 s), to the run end; first cpu_load test injection, offset 0",
+  "window_s": 60,
+  "edge_check_interval_s": 15,
+  "routine_interval_s": 60,
+  "round_deadline_fraction": 0.5,
+  "edge_nodes": 3,
+  "budget": {
+    "rate_bytes_per_s": 30000,
+    "drop": {
+      "start_s": 95,
+      "depth": 0.9993333333333333,
+      "duration_s": 600
+    }
+  },
+  "queue_order": [
+    "alarm",
+    "escalation",
+    "routine"
+  ],
+  "escalation": {
+    "stable_diagnoses": 3,
+    "max_duration_s": 600,
+    "lookback_s": 0,
+    "neighbour_hops": 1
+  },
+  "seeds": [
+    42
+  ],
+  "level_cap": [
+    8,
+    2
+  ]
+}

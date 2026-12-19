@@ -1,0 +1,17 @@
+\begin{tabular}{llcccr}
+\hline
+Capacity & Variant & Correct, median delay (test) & Delay IQR (test) & (validation) & Uplink kB/run (test) \\
+\hline
+30 kB/s & Framework & 27/32, 24.5 s & 17.8-72.9 s & 77/96, 24.3 s & 4.9 \\
+30 kB/s & Fixed level & 27/32, 24.7 s & 17.9-85.1 s & 76/96, 30.6 s & 49.7 \\
+30 kB/s & Full precision & 27/32, 24.8 s & 18.4-72.5 s & 76/96, 60.2 s & 413.3 \\
+\hline
+1 kB/s & Framework & 27/32, 24.6 s & 18.0-72.9 s & 77/96, 24.4 s & 4.9 \\
+1 kB/s & Fixed level & 27/32, 30.1 s & 18.3-85.5 s & 76/96, 32.7 s & 49.7 \\
+1 kB/s & Full precision & 21/32, 78.2 s & 48.0-103.9 s & 54/96, 90.6 s & 330.1 \\
+\hline
+20 B/s & Framework & 28/32, 30.4 s & 21.4-104.4 s & 79/96, 42.5 s & 2.8 \\
+20 B/s & Fixed level & 26/32, 39.3 s & 25.9-64.6 s & 76/96, 50.4 s & 4.9 \\
+20 B/s & Full precision & 0/32, - & - & 0/96, - & 459.2 \\
+\hline
+\end{tabular}

@@ -1,0 +1,30 @@
+{
+  "_comment": "Base settings of every run, fixed before the experiments: W from the cache windows, De from the detector windows, Tr = 60 s, round deadline 0.5 Tr. Capacity levels from the size of one full routine round (scripts/data_checks.py): ample 30 kB/s (a full-precision round drains in 10% of the deadline), moderate 1 kB/s, limited 20 B/s (below the cheapest full round). level_cap from scripts/select_level.py. Compared variants: configs/experiments.json.",
+  "window_s": 60,
+  "edge_check_interval_s": 15,
+  "routine_interval_s": 60,
+  "round_deadline_fraction": 0.5,
+  "edge_nodes": 3,
+  "budget": {
+    "rate_bytes_per_s": 30000,
+    "drop": null
+  },
+  "queue_order": [
+    "alarm",
+    "escalation",
+    "routine"
+  ],
+  "escalation": {
+    "stable_diagnoses": 3,
+    "max_duration_s": 600,
+    "lookback_s": 0,
+    "neighbour_hops": 1
+  },
+  "seeds": [
+    42
+  ],
+  "level_cap": [
+    8,
+    2
+  ]
+}

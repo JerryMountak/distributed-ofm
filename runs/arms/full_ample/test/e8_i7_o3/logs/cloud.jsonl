@@ -1,0 +1,36 @@
+{"t_ms": 45015, "process": "cloud", "event": "seed_stored", "node": 0, "window_end_ms": 45000, "arrive_ms": 45012, "bytes": 342, "items": 27}
+{"t_ms": 45025, "process": "cloud", "event": "seed_stored", "node": 1, "window_end_ms": 45000, "arrive_ms": 45023, "bytes": 342, "items": 27}
+{"t_ms": 45037, "process": "cloud", "event": "seed_stored", "node": 2, "window_end_ms": 45000, "arrive_ms": 45035, "bytes": 342, "items": 27}
+{"t_ms": 105001, "process": "cloud", "event": "round_request", "round": 1, "window_end_ms": 105000, "deadline_ms": 135000, "shares": [[0, 300000], [1, 300000], [2, 300000]], "bytes": 41}
+{"t_ms": 105050, "process": "cloud", "event": "reply_received", "purpose": "routine", "round": 1, "node": 1, "bytes": 342, "items": 27, "late": false}
+{"t_ms": 105062, "process": "cloud", "event": "reply_received", "purpose": "routine", "round": 1, "node": 0, "bytes": 342, "items": 27, "late": false}
+{"t_ms": 105073, "process": "cloud", "event": "reply_received", "purpose": "routine", "round": 1, "node": 2, "bytes": 342, "items": 27, "late": false}
+{"t_ms": 135017, "process": "cloud", "event": "diagnosis", "trigger": "round", "ref": 1, "available": 81, "max_age_ms": 30000, "input_ages": {"metrics": [27, 30.0, 30.0], "logs": [27, 30.0, 30.0], "traces": [27, 30.0, 30.0]}, "newest_window_end_ms": 105000, "anomaly": true, "top": [15, 16, 19], "uncertain": false, "p_anomaly": 0.8595, "fault": 2, "escalation_active": false}
+{"t_ms": 135017, "process": "cloud", "event": "escalation_enter", "trigger": "round", "suspects": [15]}
+{"t_ms": 135018, "process": "cloud", "event": "escalation_request", "request": 1, "node": 2, "window_end_ms": 135017, "deadline_ms": 150017, "budget_bytes": 450000, "bytes": 41, "services": [15], "modalities": [0, 1, 2]}
+{"t_ms": 135064, "process": "cloud", "event": "reply_received", "purpose": "escalation", "request": 1, "node": 2, "bytes": 54, "items": 3, "late": false}
+{"t_ms": 135075, "process": "cloud", "event": "diagnosis", "trigger": "escalation", "ref": 1, "available": 81, "max_age_ms": 30065, "input_ages": {"metrics": [27, 30.1, 30.1], "logs": [27, 30.1, 30.1], "traces": [27, 30.1, 30.1]}, "newest_window_end_ms": 135000, "anomaly": true, "top": [15, 16, 19], "uncertain": false, "p_anomaly": 0.8643, "fault": 2, "escalation_active": true}
+{"t_ms": 150017, "process": "cloud", "event": "escalation_request", "request": 2, "node": 2, "window_end_ms": 150017, "deadline_ms": 165017, "budget_bytes": 450000, "bytes": 41, "services": [15], "modalities": [0, 1, 2]}
+{"t_ms": 150063, "process": "cloud", "event": "reply_received", "purpose": "escalation", "request": 2, "node": 2, "bytes": 54, "items": 3, "late": false}
+{"t_ms": 150073, "process": "cloud", "event": "diagnosis", "trigger": "escalation", "ref": 2, "available": 81, "max_age_ms": 45063, "input_ages": {"metrics": [27, 45.1, 45.1], "logs": [27, 45.1, 45.1], "traces": [27, 45.1, 45.1]}, "newest_window_end_ms": 150000, "anomaly": true, "top": [15, 16, 19], "uncertain": false, "p_anomaly": 0.869, "fault": 2, "escalation_active": true}
+{"t_ms": 165000, "process": "cloud", "event": "round_paused", "round": 2, "window_end_ms": 165000}
+{"t_ms": 165018, "process": "cloud", "event": "escalation_request", "request": 3, "node": 2, "window_end_ms": 165018, "deadline_ms": 180018, "budget_bytes": 450000, "bytes": 41, "services": [15], "modalities": [0, 1, 2]}
+{"t_ms": 165062, "process": "cloud", "event": "reply_received", "purpose": "escalation", "request": 3, "node": 2, "bytes": 54, "items": 3, "late": false}
+{"t_ms": 165072, "process": "cloud", "event": "diagnosis", "trigger": "escalation", "ref": 3, "available": 81, "max_age_ms": 60062, "input_ages": {"metrics": [27, 60.1, 60.1], "logs": [27, 60.1, 60.1], "traces": [27, 60.1, 60.1]}, "newest_window_end_ms": 165000, "anomaly": true, "top": [15, 16, 19], "uncertain": false, "p_anomaly": 0.9963, "fault": 2, "escalation_active": true}
+{"t_ms": 165072, "process": "cloud", "event": "escalation_exit", "reason": "stable"}
+{"t_ms": 225001, "process": "cloud", "event": "round_request", "round": 3, "window_end_ms": 225000, "deadline_ms": 255000, "shares": [[0, 300000], [1, 300000], [2, 300000]], "bytes": 41}
+{"t_ms": 225049, "process": "cloud", "event": "reply_received", "purpose": "routine", "round": 3, "node": 1, "bytes": 342, "items": 27, "late": false}
+{"t_ms": 225061, "process": "cloud", "event": "reply_received", "purpose": "routine", "round": 3, "node": 0, "bytes": 342, "items": 27, "late": false}
+{"t_ms": 225072, "process": "cloud", "event": "reply_received", "purpose": "routine", "round": 3, "node": 2, "bytes": 342, "items": 27, "late": false}
+{"t_ms": 255013, "process": "cloud", "event": "diagnosis", "trigger": "round", "ref": 3, "available": 81, "max_age_ms": 30001, "input_ages": {"metrics": [27, 30.0, 30.0], "logs": [27, 30.0, 30.0], "traces": [27, 30.0, 30.0]}, "newest_window_end_ms": 225000, "anomaly": true, "top": [15, 30, 7], "uncertain": false, "p_anomaly": 0.8315, "fault": 2, "escalation_active": false}
+{"t_ms": 285002, "process": "cloud", "event": "round_request", "round": 4, "window_end_ms": 285000, "deadline_ms": 315000, "shares": [[0, 300000], [1, 300000], [2, 300000]], "bytes": 41}
+{"t_ms": 285044, "process": "cloud", "event": "reply_received", "purpose": "routine", "round": 4, "node": 1, "bytes": 342, "items": 27, "late": false}
+{"t_ms": 285055, "process": "cloud", "event": "reply_received", "purpose": "routine", "round": 4, "node": 2, "bytes": 342, "items": 27, "late": false}
+{"t_ms": 285067, "process": "cloud", "event": "reply_received", "purpose": "routine", "round": 4, "node": 0, "bytes": 342, "items": 27, "late": false}
+{"t_ms": 315013, "process": "cloud", "event": "diagnosis", "trigger": "round", "ref": 4, "available": 81, "max_age_ms": 30001, "input_ages": {"metrics": [27, 30.0, 30.0], "logs": [27, 30.0, 30.0], "traces": [27, 30.0, 30.0]}, "newest_window_end_ms": 285000, "anomaly": true, "top": [15, 19, 11], "uncertain": false, "p_anomaly": 0.981, "fault": 2, "escalation_active": false}
+{"t_ms": 345002, "process": "cloud", "event": "round_request", "round": 5, "window_end_ms": 345000, "deadline_ms": 375000, "shares": [[0, 300000], [1, 300000], [2, 300000]], "bytes": 41}
+{"t_ms": 345043, "process": "cloud", "event": "reply_received", "purpose": "routine", "round": 5, "node": 1, "bytes": 342, "items": 27, "late": false}
+{"t_ms": 345055, "process": "cloud", "event": "reply_received", "purpose": "routine", "round": 5, "node": 0, "bytes": 342, "items": 27, "late": false}
+{"t_ms": 345067, "process": "cloud", "event": "reply_received", "purpose": "routine", "round": 5, "node": 2, "bytes": 342, "items": 27, "late": false}
+{"t_ms": 375014, "process": "cloud", "event": "diagnosis", "trigger": "round", "ref": 5, "available": 81, "max_age_ms": 30000, "input_ages": {"metrics": [27, 30.0, 30.0], "logs": [27, 30.0, 30.0], "traces": [27, 30.0, 30.0]}, "newest_window_end_ms": 345000, "anomaly": true, "top": [15, 14, 21], "uncertain": false, "p_anomaly": 0.6131, "fault": 2, "escalation_active": false}
+{"t_ms": 405870, "process": "cloud", "event": "stopped", "bytes_received": 4266}

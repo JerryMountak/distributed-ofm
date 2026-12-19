@@ -1,0 +1,15 @@
+\begin{tabular}{lllrcrr}
+\hline
+Split & Capacity & Variant & Runs & Correct, median delay & Uplink kB/run & Edge time s/run (live) \\
+\hline
+test & 30 kB/s & Framework & 32 & 27/32, 24.5 s & 4.9 & 18.6 \\
+test & 30 kB/s & Routine only, full precision & 8 & 7/8, 25.7 s & 1951.4 & 51.9 \\
+test & 20 B/s & Framework & 32 & 28/32, 30.4 s & 2.8 & 17.9 \\
+test & 20 B/s & Routine only, full precision & 8 & 0/8, - & 1951.4 & 53.2 \\
+\hline
+validation & 30 kB/s & Framework & 96 & 77/96, 24.3 s & 5.1 & - \\
+validation & 30 kB/s & Routine only, full precision & 24 & 20/24, 24.9 s & 1958.4 & - \\
+validation & 20 B/s & Framework & 96 & 79/96, 42.5 s & 3.1 & - \\
+validation & 20 B/s & Routine only, full precision & 24 & 0/24, - & 1958.4 & - \\
+\hline
+\end{tabular}

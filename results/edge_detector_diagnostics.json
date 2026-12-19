@@ -1,0 +1,1810 @@
+{
+  "inventory": {
+    "periods_in_episodes": [
+      {
+        "episode": 0,
+        "type": "cpu_load",
+        "service": "text-service",
+        "start_s": 3.334613084793091,
+        "end_s": 123.33461308479309,
+        "ticks": [
+          0,
+          2
+        ]
+      },
+      {
+        "episode": 0,
+        "type": "network_delay",
+        "service": "text-service",
+        "start_s": 156.47980904579163,
+        "end_s": 276.4798090457916,
+        "ticks": [
+          2,
+          4
+        ]
+      },
+      {
+        "episode": 0,
+        "type": "network_loss",
+        "service": "text-service",
+        "start_s": 319.41367197036743,
+        "end_s": 439.41367197036743,
+        "ticks": [
+          5,
+          7
+        ]
+      },
+      {
+        "episode": 0,
+        "type": "cpu_load",
+        "service": "home-timeline-service",
+        "start_s": 473.5153970718384,
+        "end_s": 593.5153970718384,
+        "ticks": [
+          7,
+          9
+        ]
+      },
+      {
+        "episode": 0,
+        "type": "network_delay",
+        "service": "home-timeline-service",
+        "start_s": 626.5615019798279,
+        "end_s": 746.5615019798279,
+        "ticks": [
+          10,
+          12
+        ]
+      },
+      {
+        "episode": 0,
+        "type": "network_loss",
+        "service": "home-timeline-service",
+        "start_s": 789.5236558914185,
+        "end_s": 909.5236558914185,
+        "ticks": [
+          13,
+          15
+        ]
+      },
+      {
+        "episode": 0,
+        "type": "cpu_load",
+        "service": "media-service",
+        "start_s": 943.5966110229492,
+        "end_s": 1063.5966110229492,
+        "ticks": [
+          15,
+          17
+        ]
+      },
+      {
+        "episode": 0,
+        "type": "network_delay",
+        "service": "media-service",
+        "start_s": 1096.6285281181335,
+        "end_s": 1216.6285281181335,
+        "ticks": [
+          18,
+          20
+        ]
+      },
+      {
+        "episode": 0,
+        "type": "network_loss",
+        "service": "media-service",
+        "start_s": 1259.5139319896698,
+        "end_s": 1379.5139319896698,
+        "ticks": [
+          20,
+          22
+        ]
+      },
+      {
+        "episode": 1,
+        "type": "cpu_load",
+        "service": "post-storage-service",
+        "start_s": 3.4258899688720703,
+        "end_s": 123.42588996887207,
+        "ticks": [
+          0,
+          2
+        ]
+      },
+      {
+        "episode": 1,
+        "type": "network_delay",
+        "service": "post-storage-service",
+        "start_s": 156.49165105819702,
+        "end_s": 276.491651058197,
+        "ticks": [
+          2,
+          4
+        ]
+      },
+      {
+        "episode": 1,
+        "type": "network_loss",
+        "service": "post-storage-service",
+        "start_s": 319.39697003364563,
+        "end_s": 439.39697003364563,
+        "ticks": [
+          5,
+          7
+        ]
+      },
+      {
+        "episode": 1,
+        "type": "cpu_load",
+        "service": "social-graph-service",
+        "start_s": 473.43612003326416,
+        "end_s": 593.4361200332642,
+        "ticks": [
+          7,
+          9
+        ]
+      },
+      {
+        "episode": 1,
+        "type": "network_delay",
+        "service": "social-graph-service",
+        "start_s": 626.643965959549,
+        "end_s": 746.643965959549,
+        "ticks": [
+          10,
+          12
+        ]
+      },
+      {
+        "episode": 1,
+        "type": "network_loss",
+        "service": "social-graph-service",
+        "start_s": 789.5934228897095,
+        "end_s": 909.5934228897095,
+        "ticks": [
+          13,
+          15
+        ]
+      },
+      {
+        "episode": 1,
+        "type": "cpu_load",
+        "service": "url-shorten-service",
+        "start_s": 943.6651890277863,
+        "end_s": 1063.6651890277863,
+        "ticks": [
+          15,
+          17
+        ]
+      },
+      {
+        "episode": 1,
+        "type": "network_delay",
+        "service": "url-shorten-service",
+        "start_s": 1096.7179799079895,
+        "end_s": 1216.7179799079895,
+        "ticks": [
+          18,
+          20
+        ]
+      },
+      {
+        "episode": 1,
+        "type": "network_loss",
+        "service": "url-shorten-service",
+        "start_s": 1259.636400938034,
+        "end_s": 1379.636400938034,
+        "ticks": [
+          20,
+          22
+        ]
+      },
+      {
+        "episode": 2,
+        "type": "cpu_load",
+        "service": "nginx-web-server",
+        "start_s": 4.2663280963897705,
+        "end_s": 124.26632809638977,
+        "ticks": [
+          0,
+          2
+        ]
+      },
+      {
+        "episode": 2,
+        "type": "network_delay",
+        "service": "nginx-web-server",
+        "start_s": 157.2933850288391,
+        "end_s": 277.2933850288391,
+        "ticks": [
+          2,
+          4
+        ]
+      },
+      {
+        "episode": 2,
+        "type": "network_loss",
+        "service": "nginx-web-server",
+        "start_s": 320.25848293304443,
+        "end_s": 440.25848293304443,
+        "ticks": [
+          5,
+          7
+        ]
+      },
+      {
+        "episode": 2,
+        "type": "cpu_load",
+        "service": "unique-id-service",
+        "start_s": 474.36276602745056,
+        "end_s": 594.3627660274506,
+        "ticks": [
+          7,
+          9
+        ]
+      },
+      {
+        "episode": 2,
+        "type": "network_delay",
+        "service": "unique-id-service",
+        "start_s": 627.4033799171448,
+        "end_s": 747.4033799171448,
+        "ticks": [
+          10,
+          12
+        ]
+      },
+      {
+        "episode": 2,
+        "type": "network_loss",
+        "service": "unique-id-service",
+        "start_s": 790.3094620704651,
+        "end_s": 910.3094620704651,
+        "ticks": [
+          13,
+          15
+        ]
+      },
+      {
+        "episode": 2,
+        "type": "cpu_load",
+        "service": "user-service",
+        "start_s": 944.3252460956573,
+        "end_s": 1064.3252460956573,
+        "ticks": [
+          15,
+          17
+        ]
+      },
+      {
+        "episode": 2,
+        "type": "network_delay",
+        "service": "user-service",
+        "start_s": 1097.4167680740356,
+        "end_s": 1217.4167680740356,
+        "ticks": [
+          18,
+          20
+        ]
+      },
+      {
+        "episode": 2,
+        "type": "network_loss",
+        "service": "user-service",
+        "start_s": 1260.360869884491,
+        "end_s": 1380.360869884491,
+        "ticks": [
+          21,
+          22
+        ]
+      },
+      {
+        "episode": 3,
+        "type": "cpu_load",
+        "service": "compose-post-service",
+        "start_s": 3.8428280353546143,
+        "end_s": 123.84282803535461,
+        "ticks": [
+          0,
+          2
+        ]
+      },
+      {
+        "episode": 3,
+        "type": "network_delay",
+        "service": "compose-post-service",
+        "start_s": 156.9573040008545,
+        "end_s": 276.9573040008545,
+        "ticks": [
+          2,
+          4
+        ]
+      },
+      {
+        "episode": 3,
+        "type": "network_loss",
+        "service": "compose-post-service",
+        "start_s": 319.88563108444214,
+        "end_s": 439.88563108444214,
+        "ticks": [
+          5,
+          7
+        ]
+      },
+      {
+        "episode": 3,
+        "type": "cpu_load",
+        "service": "user-timeline-service",
+        "start_s": 474.84600806236267,
+        "end_s": 594.8460080623627,
+        "ticks": [
+          7,
+          9
+        ]
+      },
+      {
+        "episode": 3,
+        "type": "network_delay",
+        "service": "user-timeline-service",
+        "start_s": 627.939455986023,
+        "end_s": 747.939455986023,
+        "ticks": [
+          10,
+          12
+        ]
+      },
+      {
+        "episode": 3,
+        "type": "network_loss",
+        "service": "user-timeline-service",
+        "start_s": 790.8791890144348,
+        "end_s": 910.8791890144348,
+        "ticks": [
+          13,
+          15
+        ]
+      },
+      {
+        "episode": 3,
+        "type": "cpu_load",
+        "service": "user-mention-service",
+        "start_s": 945.9293010234833,
+        "end_s": 1065.9293010234833,
+        "ticks": [
+          15,
+          17
+        ]
+      },
+      {
+        "episode": 3,
+        "type": "network_delay",
+        "service": "user-mention-service",
+        "start_s": 1098.9746179580688,
+        "end_s": 1218.9746179580688,
+        "ticks": [
+          18,
+          20
+        ]
+      },
+      {
+        "episode": 3,
+        "type": "network_loss",
+        "service": "user-mention-service",
+        "start_s": 1261.9045040607452,
+        "end_s": 1381.9045040607452,
+        "ticks": [
+          21,
+          22
+        ]
+      },
+      {
+        "episode": 7,
+        "type": "cpu_load",
+        "service": "ts-food-service",
+        "start_s": 3.064903974533081,
+        "end_s": 603.0649039745331,
+        "ticks": [
+          0,
+          10
+        ]
+      },
+      {
+        "episode": 7,
+        "type": "network_delay",
+        "service": "ts-food-service",
+        "start_s": 717.6371719837189,
+        "end_s": 1317.6371719837189,
+        "ticks": [
+          11,
+          21
+        ]
+      },
+      {
+        "episode": 7,
+        "type": "network_loss",
+        "service": "ts-food-service",
+        "start_s": 1442.0185470581055,
+        "end_s": 2042.0185470581055,
+        "ticks": [
+          24,
+          34
+        ]
+      },
+      {
+        "episode": 7,
+        "type": "cpu_load",
+        "service": "ts-travel-service",
+        "start_s": 2156.9386599063873,
+        "end_s": 2756.9386599063873,
+        "ticks": [
+          35,
+          45
+        ]
+      },
+      {
+        "episode": 7,
+        "type": "network_delay",
+        "service": "ts-travel-service",
+        "start_s": 2871.378530025482,
+        "end_s": 3471.378530025482,
+        "ticks": [
+          47,
+          57
+        ]
+      },
+      {
+        "episode": 7,
+        "type": "network_loss",
+        "service": "ts-travel-service",
+        "start_s": 3595.7207419872284,
+        "end_s": 4195.720741987228,
+        "ticks": [
+          59,
+          69
+        ]
+      },
+      {
+        "episode": 7,
+        "type": "cpu_load",
+        "service": "ts-contacts-service",
+        "start_s": 4311.111051082611,
+        "end_s": 4911.111051082611,
+        "ticks": [
+          71,
+          81
+        ]
+      },
+      {
+        "episode": 7,
+        "type": "network_delay",
+        "service": "ts-contacts-service",
+        "start_s": 5025.357981920242,
+        "end_s": 5625.357981920242,
+        "ticks": [
+          83,
+          93
+        ]
+      },
+      {
+        "episode": 7,
+        "type": "network_loss",
+        "service": "ts-contacts-service",
+        "start_s": 5749.640177965164,
+        "end_s": 6349.640177965164,
+        "ticks": [
+          95,
+          105
+        ]
+      },
+      {
+        "episode": 8,
+        "type": "cpu_load",
+        "service": "ts-user-service",
+        "start_s": 3.294469118118286,
+        "end_s": 603.2944691181183,
+        "ticks": [
+          0,
+          10
+        ]
+      },
+      {
+        "episode": 8,
+        "type": "network_delay",
+        "service": "ts-user-service",
+        "start_s": 717.6096150875092,
+        "end_s": 1317.6096150875092,
+        "ticks": [
+          11,
+          21
+        ]
+      },
+      {
+        "episode": 8,
+        "type": "network_loss",
+        "service": "ts-user-service",
+        "start_s": 1441.9366309642792,
+        "end_s": 2041.9366309642792,
+        "ticks": [
+          24,
+          34
+        ]
+      },
+      {
+        "episode": 8,
+        "type": "cpu_load",
+        "service": "ts-notification-service",
+        "start_s": 2156.8383600711823,
+        "end_s": 2756.8383600711823,
+        "ticks": [
+          35,
+          45
+        ]
+      },
+      {
+        "episode": 8,
+        "type": "network_delay",
+        "service": "ts-notification-service",
+        "start_s": 2871.2231810092926,
+        "end_s": 3471.2231810092926,
+        "ticks": [
+          47,
+          57
+        ]
+      },
+      {
+        "episode": 8,
+        "type": "network_loss",
+        "service": "ts-notification-service",
+        "start_s": 3595.6697010993958,
+        "end_s": 4195.669701099396,
+        "ticks": [
+          59,
+          69
+        ]
+      },
+      {
+        "episode": 8,
+        "type": "cpu_load",
+        "service": "ts-inside-payment-service",
+        "start_s": 4310.608108997345,
+        "end_s": 4910.608108997345,
+        "ticks": [
+          71,
+          81
+        ]
+      },
+      {
+        "episode": 8,
+        "type": "network_delay",
+        "service": "ts-inside-payment-service",
+        "start_s": 5024.868820905685,
+        "end_s": 5624.868820905685,
+        "ticks": [
+          83,
+          93
+        ]
+      },
+      {
+        "episode": 8,
+        "type": "network_loss",
+        "service": "ts-inside-payment-service",
+        "start_s": 5749.3529489040375,
+        "end_s": 6349.3529489040375,
+        "ticks": [
+          95,
+          105
+        ]
+      },
+      {
+        "episode": 9,
+        "type": "cpu_load",
+        "service": "ts-route-plan-service",
+        "start_s": 3.117079973220825,
+        "end_s": 603.1170799732208,
+        "ticks": [
+          0,
+          10
+        ]
+      },
+      {
+        "episode": 9,
+        "type": "network_delay",
+        "service": "ts-route-plan-service",
+        "start_s": 717.3589389324188,
+        "end_s": 1317.3589389324188,
+        "ticks": [
+          11,
+          21
+        ]
+      },
+      {
+        "episode": 9,
+        "type": "network_loss",
+        "service": "ts-route-plan-service",
+        "start_s": 1441.7007219791412,
+        "end_s": 2041.7007219791412,
+        "ticks": [
+          24,
+          34
+        ]
+      },
+      {
+        "episode": 9,
+        "type": "cpu_load",
+        "service": "ts-assurance-service",
+        "start_s": 2156.81574010849,
+        "end_s": 2756.81574010849,
+        "ticks": [
+          35,
+          45
+        ]
+      },
+      {
+        "episode": 9,
+        "type": "network_delay",
+        "service": "ts-assurance-service",
+        "start_s": 2871.076203107834,
+        "end_s": 3471.076203107834,
+        "ticks": [
+          47,
+          57
+        ]
+      },
+      {
+        "episode": 9,
+        "type": "network_loss",
+        "service": "ts-assurance-service",
+        "start_s": 3595.547441959381,
+        "end_s": 4195.547441959381,
+        "ticks": [
+          59,
+          69
+        ]
+      },
+      {
+        "episode": 9,
+        "type": "cpu_load",
+        "service": "ts-price-service",
+        "start_s": 4310.479746103287,
+        "end_s": 4910.479746103287,
+        "ticks": [
+          71,
+          81
+        ]
+      },
+      {
+        "episode": 9,
+        "type": "network_delay",
+        "service": "ts-price-service",
+        "start_s": 5024.7520480155945,
+        "end_s": 5624.7520480155945,
+        "ticks": [
+          83,
+          93
+        ]
+      },
+      {
+        "episode": 9,
+        "type": "network_loss",
+        "service": "ts-price-service",
+        "start_s": 5749.082324981689,
+        "end_s": 6349.082324981689,
+        "ticks": [
+          95,
+          105
+        ]
+      },
+      {
+        "episode": 10,
+        "type": "cpu_load",
+        "service": "ts-train-service",
+        "start_s": 3.1230719089508057,
+        "end_s": 603.1230719089508,
+        "ticks": [
+          0,
+          10
+        ]
+      },
+      {
+        "episode": 10,
+        "type": "network_delay",
+        "service": "ts-train-service",
+        "start_s": 717.3640549182892,
+        "end_s": 1317.3640549182892,
+        "ticks": [
+          11,
+          21
+        ]
+      },
+      {
+        "episode": 10,
+        "type": "network_loss",
+        "service": "ts-train-service",
+        "start_s": 1441.6753509044647,
+        "end_s": 2041.6753509044647,
+        "ticks": [
+          24,
+          34
+        ]
+      },
+      {
+        "episode": 10,
+        "type": "cpu_load",
+        "service": "ts-order-service",
+        "start_s": 2156.5874450206757,
+        "end_s": 2756.5874450206757,
+        "ticks": [
+          35,
+          45
+        ]
+      },
+      {
+        "episode": 10,
+        "type": "network_delay",
+        "service": "ts-order-service",
+        "start_s": 2870.9526948928833,
+        "end_s": 3470.9526948928833,
+        "ticks": [
+          47,
+          57
+        ]
+      },
+      {
+        "episode": 10,
+        "type": "network_loss",
+        "service": "ts-order-service",
+        "start_s": 3595.3631529808044,
+        "end_s": 4195.363152980804,
+        "ticks": [
+          59,
+          69
+        ]
+      },
+      {
+        "episode": 10,
+        "type": "cpu_load",
+        "service": "ts-cancel-service",
+        "start_s": 4311.518665075302,
+        "end_s": 4911.518665075302,
+        "ticks": [
+          71,
+          81
+        ]
+      },
+      {
+        "episode": 10,
+        "type": "network_delay",
+        "service": "ts-cancel-service",
+        "start_s": 5025.660202026367,
+        "end_s": 5625.660202026367,
+        "ticks": [
+          83,
+          93
+        ]
+      },
+      {
+        "episode": 10,
+        "type": "network_loss",
+        "service": "ts-cancel-service",
+        "start_s": 5749.972085952759,
+        "end_s": 6349.972085952759,
+        "ticks": [
+          95,
+          105
+        ]
+      },
+      {
+        "episode": 11,
+        "type": "cpu_load",
+        "service": "ts-basic-service",
+        "start_s": 3.643996000289917,
+        "end_s": 603.6439960002899,
+        "ticks": [
+          0,
+          10
+        ]
+      },
+      {
+        "episode": 11,
+        "type": "network_delay",
+        "service": "ts-basic-service",
+        "start_s": 718.0966548919678,
+        "end_s": 1318.0966548919678,
+        "ticks": [
+          11,
+          21
+        ]
+      },
+      {
+        "episode": 11,
+        "type": "network_loss",
+        "service": "ts-basic-service",
+        "start_s": 1442.4627809524536,
+        "end_s": 2042.4627809524536,
+        "ticks": [
+          24,
+          34
+        ]
+      },
+      {
+        "episode": 11,
+        "type": "cpu_load",
+        "service": "ts-order-other-service",
+        "start_s": 2157.459862947464,
+        "end_s": 2757.459862947464,
+        "ticks": [
+          35,
+          45
+        ]
+      },
+      {
+        "episode": 11,
+        "type": "network_delay",
+        "service": "ts-order-other-service",
+        "start_s": 2871.6996400356293,
+        "end_s": 3471.6996400356293,
+        "ticks": [
+          47,
+          57
+        ]
+      },
+      {
+        "episode": 11,
+        "type": "network_loss",
+        "service": "ts-order-other-service",
+        "start_s": 3595.9254128932953,
+        "end_s": 4195.925412893295,
+        "ticks": [
+          59,
+          69
+        ]
+      },
+      {
+        "episode": 11,
+        "type": "cpu_load",
+        "service": "ts-travel-plan-service",
+        "start_s": 4310.73609495163,
+        "end_s": 4910.73609495163,
+        "ticks": [
+          71,
+          81
+        ]
+      },
+      {
+        "episode": 11,
+        "type": "network_delay",
+        "service": "ts-travel-plan-service",
+        "start_s": 5024.985635995865,
+        "end_s": 5624.985635995865,
+        "ticks": [
+          83,
+          93
+        ]
+      },
+      {
+        "episode": 11,
+        "type": "network_loss",
+        "service": "ts-travel-plan-service",
+        "start_s": 5749.3860039711,
+        "end_s": 6349.3860039711,
+        "ticks": [
+          95,
+          105
+        ]
+      },
+      {
+        "episode": 12,
+        "type": "cpu_load",
+        "service": "ts-food-map-service",
+        "start_s": 3.297450065612793,
+        "end_s": 603.2974500656128,
+        "ticks": [
+          0,
+          10
+        ]
+      },
+      {
+        "episode": 12,
+        "type": "network_delay",
+        "service": "ts-food-map-service",
+        "start_s": 717.6240808963776,
+        "end_s": 1317.6240808963776,
+        "ticks": [
+          11,
+          21
+        ]
+      },
+      {
+        "episode": 12,
+        "type": "network_loss",
+        "service": "ts-food-map-service",
+        "start_s": 1441.9277369976044,
+        "end_s": 2041.9277369976044,
+        "ticks": [
+          24,
+          34
+        ]
+      },
+      {
+        "episode": 12,
+        "type": "cpu_load",
+        "service": "ts-config-service",
+        "start_s": 2156.776447057724,
+        "end_s": 2756.776447057724,
+        "ticks": [
+          35,
+          45
+        ]
+      },
+      {
+        "episode": 12,
+        "type": "network_delay",
+        "service": "ts-config-service",
+        "start_s": 2871.027620077133,
+        "end_s": 3471.027620077133,
+        "ticks": [
+          47,
+          57
+        ]
+      },
+      {
+        "episode": 12,
+        "type": "network_loss",
+        "service": "ts-config-service",
+        "start_s": 3595.3093960285187,
+        "end_s": 4195.309396028519,
+        "ticks": [
+          59,
+          69
+        ]
+      },
+      {
+        "episode": 12,
+        "type": "cpu_load",
+        "service": "ts-security-service",
+        "start_s": 4310.2187740802765,
+        "end_s": 4910.2187740802765,
+        "ticks": [
+          71,
+          81
+        ]
+      },
+      {
+        "episode": 12,
+        "type": "network_delay",
+        "service": "ts-security-service",
+        "start_s": 5024.447273015976,
+        "end_s": 5624.447273015976,
+        "ticks": [
+          83,
+          93
+        ]
+      },
+      {
+        "episode": 12,
+        "type": "network_loss",
+        "service": "ts-security-service",
+        "start_s": 5748.781034946442,
+        "end_s": 6348.781034946442,
+        "ticks": [
+          95,
+          105
+        ]
+      },
+      {
+        "episode": 13,
+        "type": "cpu_load",
+        "service": "ts-station-service",
+        "start_s": 4.6878979206085205,
+        "end_s": 604.6878979206085,
+        "ticks": [
+          0,
+          10
+        ]
+      },
+      {
+        "episode": 13,
+        "type": "network_delay",
+        "service": "ts-station-service",
+        "start_s": 718.9325149059296,
+        "end_s": 1318.9325149059296,
+        "ticks": [
+          11,
+          21
+        ]
+      },
+      {
+        "episode": 13,
+        "type": "network_loss",
+        "service": "ts-station-service",
+        "start_s": 1443.2876329421997,
+        "end_s": 2043.2876329421997,
+        "ticks": [
+          24,
+          34
+        ]
+      },
+      {
+        "episode": 13,
+        "type": "cpu_load",
+        "service": "ts-travel2-service",
+        "start_s": 2158.2260088920593,
+        "end_s": 2758.2260088920593,
+        "ticks": [
+          35,
+          45
+        ]
+      },
+      {
+        "episode": 13,
+        "type": "network_delay",
+        "service": "ts-travel2-service",
+        "start_s": 2872.4081490039825,
+        "end_s": 3472.4081490039825,
+        "ticks": [
+          47,
+          57
+        ]
+      },
+      {
+        "episode": 13,
+        "type": "network_loss",
+        "service": "ts-travel2-service",
+        "start_s": 3596.719904899597,
+        "end_s": 4196.719904899597,
+        "ticks": [
+          59,
+          69
+        ]
+      },
+      {
+        "episode": 13,
+        "type": "cpu_load",
+        "service": "ts-payment-service",
+        "start_s": 4311.537974119186,
+        "end_s": 4911.537974119186,
+        "ticks": [
+          71,
+          81
+        ]
+      },
+      {
+        "episode": 13,
+        "type": "network_delay",
+        "service": "ts-payment-service",
+        "start_s": 5025.739907026291,
+        "end_s": 5625.739907026291,
+        "ticks": [
+          83,
+          93
+        ]
+      },
+      {
+        "episode": 13,
+        "type": "network_loss",
+        "service": "ts-payment-service",
+        "start_s": 5750.018218994141,
+        "end_s": 6350.018218994141,
+        "ticks": [
+          95,
+          105
+        ]
+      },
+      {
+        "episode": 14,
+        "type": "cpu_load",
+        "service": "ts-preserve-service",
+        "start_s": 2.846695899963379,
+        "end_s": 602.8466958999634,
+        "ticks": [
+          0,
+          10
+        ]
+      },
+      {
+        "episode": 14,
+        "type": "network_delay",
+        "service": "ts-preserve-service",
+        "start_s": 717.0943078994751,
+        "end_s": 1317.094307899475,
+        "ticks": [
+          11,
+          21
+        ]
+      },
+      {
+        "episode": 14,
+        "type": "network_loss",
+        "service": "ts-preserve-service",
+        "start_s": 1441.4150168895721,
+        "end_s": 2041.4150168895721,
+        "ticks": [
+          24,
+          34
+        ]
+      },
+      {
+        "episode": 14,
+        "type": "cpu_load",
+        "service": "ts-seat-service",
+        "start_s": 2156.2476739883423,
+        "end_s": 2756.2476739883423,
+        "ticks": [
+          35,
+          45
+        ]
+      },
+      {
+        "episode": 14,
+        "type": "network_delay",
+        "service": "ts-seat-service",
+        "start_s": 2870.5120329856873,
+        "end_s": 3470.5120329856873,
+        "ticks": [
+          47,
+          57
+        ]
+      },
+      {
+        "episode": 14,
+        "type": "network_loss",
+        "service": "ts-seat-service",
+        "start_s": 3594.856765985489,
+        "end_s": 4194.856765985489,
+        "ticks": [
+          59,
+          69
+        ]
+      },
+      {
+        "episode": 14,
+        "type": "cpu_load",
+        "service": "ts-verification-code-service",
+        "start_s": 4309.78352189064,
+        "end_s": 4909.78352189064,
+        "ticks": [
+          71,
+          81
+        ]
+      },
+      {
+        "episode": 14,
+        "type": "network_delay",
+        "service": "ts-verification-code-service",
+        "start_s": 5024.077511072159,
+        "end_s": 5624.077511072159,
+        "ticks": [
+          83,
+          93
+        ]
+      },
+      {
+        "episode": 14,
+        "type": "network_loss",
+        "service": "ts-verification-code-service",
+        "start_s": 5748.470916032791,
+        "end_s": 6348.470916032791,
+        "ticks": [
+          95,
+          105
+        ]
+      },
+      {
+        "episode": 15,
+        "type": "cpu_load",
+        "service": "ts-auth-service",
+        "start_s": 2.8830249309539795,
+        "end_s": 602.883024930954,
+        "ticks": [
+          0,
+          10
+        ]
+      },
+      {
+        "episode": 15,
+        "type": "network_delay",
+        "service": "ts-auth-service",
+        "start_s": 717.2638750076294,
+        "end_s": 1317.2638750076294,
+        "ticks": [
+          11,
+          21
+        ]
+      },
+      {
+        "episode": 15,
+        "type": "network_loss",
+        "service": "ts-auth-service",
+        "start_s": 1441.5476779937744,
+        "end_s": 2041.5476779937744,
+        "ticks": [
+          24,
+          34
+        ]
+      },
+      {
+        "episode": 15,
+        "type": "cpu_load",
+        "service": "ts-route-service",
+        "start_s": 2156.4843249320984,
+        "end_s": 2756.4843249320984,
+        "ticks": [
+          35,
+          45
+        ]
+      },
+      {
+        "episode": 15,
+        "type": "network_delay",
+        "service": "ts-route-service",
+        "start_s": 2870.9552960395813,
+        "end_s": 3470.9552960395813,
+        "ticks": [
+          47,
+          57
+        ]
+      },
+      {
+        "episode": 15,
+        "type": "network_loss",
+        "service": "ts-route-service",
+        "start_s": 3595.3317189216614,
+        "end_s": 4195.331718921661,
+        "ticks": [
+          59,
+          69
+        ]
+      },
+      {
+        "episode": 15,
+        "type": "cpu_load",
+        "service": "ts-ticketinfo-service",
+        "start_s": 4310.197065114975,
+        "end_s": 4910.197065114975,
+        "ticks": [
+          71,
+          81
+        ]
+      },
+      {
+        "episode": 15,
+        "type": "network_delay",
+        "service": "ts-ticketinfo-service",
+        "start_s": 5024.49990606308,
+        "end_s": 5624.49990606308,
+        "ticks": [
+          83,
+          93
+        ]
+      },
+      {
+        "episode": 15,
+        "type": "network_loss",
+        "service": "ts-ticketinfo-service",
+        "start_s": 5748.7896320819855,
+        "end_s": 6348.7896320819855,
+        "ticks": [
+          95,
+          105
+        ]
+      }
+    ],
+    "counts": {
+      "cpu_load": 39,
+      "network_delay": 39,
+      "network_loss": 39
+    },
+    "fault_free_episodes": [
+      4,
+      5,
+      6,
+      16,
+      17
+    ]
+  },
+  "separability": {
+    "cutoff": 0.8,
+    "baseline": "service's own pre-fault windows when >= 5 exist, else its non-fault windows (same episode)",
+    "baseline_source_counts": {
+      "network_delay|pre-fault": 26,
+      "network_loss|pre-fault": 26,
+      "cpu_load|pre-fault": 26,
+      "network_delay|all non-fault windows": 13,
+      "network_loss|all non-fault windows": 13,
+      "cpu_load|all non-fault windows": 13
+    },
+    "windows_overlapping_two_fault_types": 6,
+    "types": {
+      "cpu_load": {
+        "n_fault_windows": 329,
+        "n_normal_windows": 2174,
+        "per_metric": {
+          "cpu_usage_system": {
+            "auroc": 0.999997203759266,
+            "separability": 0.999997203759266,
+            "direction": "up"
+          },
+          "cpu_usage_total": {
+            "auroc": 0.9999538620278897,
+            "separability": 0.9999538620278897,
+            "direction": "up"
+          },
+          "cpu_usage_user": {
+            "auroc": 0.9999776300741283,
+            "separability": 0.9999776300741283,
+            "direction": "up"
+          },
+          "memory_usage": {
+            "auroc": 0.9925661940087747,
+            "separability": 0.9925661940087747,
+            "direction": "up"
+          },
+          "memory_working_set": {
+            "auroc": 0.9921118048895066,
+            "separability": 0.9921118048895066,
+            "direction": "up"
+          },
+          "rx_bytes": {
+            "auroc": 0.554934246399141,
+            "separability": 0.554934246399141,
+            "direction": "up"
+          },
+          "tx_bytes": {
+            "auroc": 0.5679018128028678,
+            "separability": 0.5679018128028678,
+            "direction": "up"
+          }
+        },
+        "best_metric": "cpu_usage_system",
+        "best_auroc": 0.999997203759266,
+        "in_scope": true
+      },
+      "network_delay": {
+        "n_fault_windows": 333,
+        "n_normal_windows": 2174,
+        "per_metric": {
+          "cpu_usage_system": {
+            "auroc": 0.5492373698445455,
+            "separability": 0.5492373698445455,
+            "direction": "up"
+          },
+          "cpu_usage_total": {
+            "auroc": 0.5750764564012033,
+            "separability": 0.5750764564012033,
+            "direction": "up"
+          },
+          "cpu_usage_user": {
+            "auroc": 0.52878890850372,
+            "separability": 0.52878890850372,
+            "direction": "up"
+          },
+          "memory_usage": {
+            "auroc": 0.7164558762994825,
+            "separability": 0.7164558762994825,
+            "direction": "up"
+          },
+          "memory_working_set": {
+            "auroc": 0.7165221799536426,
+            "separability": 0.7165221799536426,
+            "direction": "up"
+          },
+          "rx_bytes": {
+            "auroc": 0.45589011274383856,
+            "separability": 0.5441098872561614,
+            "direction": "down"
+          },
+          "tx_bytes": {
+            "auroc": 0.43285166491238247,
+            "separability": 0.5671483350876175,
+            "direction": "down"
+          }
+        },
+        "best_metric": "memory_working_set",
+        "best_auroc": 0.7165221799536426,
+        "in_scope": false
+      },
+      "network_loss": {
+        "n_fault_windows": 329,
+        "n_normal_windows": 2174,
+        "per_metric": {
+          "cpu_usage_system": {
+            "auroc": 0.5355430159693308,
+            "separability": 0.5355430159693308,
+            "direction": "up"
+          },
+          "cpu_usage_total": {
+            "auroc": 0.6055077553736756,
+            "separability": 0.6055077553736756,
+            "direction": "up"
+          },
+          "cpu_usage_user": {
+            "auroc": 0.5226285781395491,
+            "separability": 0.5226285781395491,
+            "direction": "up"
+          },
+          "memory_usage": {
+            "auroc": 0.6920108605990105,
+            "separability": 0.6920108605990105,
+            "direction": "up"
+          },
+          "memory_working_set": {
+            "auroc": 0.6922205786540575,
+            "separability": 0.6922205786540575,
+            "direction": "up"
+          },
+          "rx_bytes": {
+            "auroc": 0.6483601446215708,
+            "separability": 0.6483601446215708,
+            "direction": "up"
+          },
+          "tx_bytes": {
+            "auroc": 0.383785438856002,
+            "separability": 0.616214561143998,
+            "direction": "down"
+          }
+        },
+        "best_metric": "memory_working_set",
+        "best_auroc": 0.6922205786540575,
+        "in_scope": false
+      }
+    }
+  },
+  "workload_shift": {
+    "global_baseline": "per-service mean/std over all label-0 windows of all episodes",
+    "episodes": [
+      {
+        "episode": 0,
+        "name": "SN Dat",
+        "fault_free": false,
+        "median_abs_mean_z": 0.3133781935850529,
+        "p90_abs_mean_z": 1.304442662946212,
+        "share_abs_mean_z_gt_1": 0.2261904761904762,
+        "median_std_ratio": 0.8526202468287123,
+        "per_metric_median_abs_mean_z": {
+          "cpu_usage_system": 0.07541503101961666,
+          "cpu_usage_total": 0.34332686121431005,
+          "cpu_usage_user": 0.07176555063179865,
+          "memory_usage": 1.1507951589855732,
+          "memory_working_set": 1.1507951589855725,
+          "rx_bytes": 0.25941850515189235,
+          "tx_bytes": 0.3133781935850529
+        }
+      },
+      {
+        "episode": 1,
+        "name": "SN Dat",
+        "fault_free": false,
+        "median_abs_mean_z": 0.35763462289705594,
+        "p90_abs_mean_z": 1.0426508441822664,
+        "share_abs_mean_z_gt_1": 0.16666666666666666,
+        "median_std_ratio": 0.8943394869227709,
+        "per_metric_median_abs_mean_z": {
+          "cpu_usage_system": 0.0739955284118034,
+          "cpu_usage_total": 0.39921546959333265,
+          "cpu_usage_user": 0.08326278774646917,
+          "memory_usage": 1.0029178084584454,
+          "memory_working_set": 1.0029117444256428,
+          "rx_bytes": 0.3108944319743302,
+          "tx_bytes": 0.3694485391911585
+        }
+      },
+      {
+        "episode": 2,
+        "name": "SN Dat",
+        "fault_free": false,
+        "median_abs_mean_z": 0.41857522608198144,
+        "p90_abs_mean_z": 0.9313755317093261,
+        "share_abs_mean_z_gt_1": 0.07142857142857142,
+        "median_std_ratio": 0.8561521382387893,
+        "per_metric_median_abs_mean_z": {
+          "cpu_usage_system": 0.09659692730254307,
+          "cpu_usage_total": 0.5034076585045975,
+          "cpu_usage_user": 0.08632003381213144,
+          "memory_usage": 0.8534082467201961,
+          "memory_working_set": 0.8414894083218708,
+          "rx_bytes": 0.40983221581454665,
+          "tx_bytes": 0.4659226138441511
+        }
+      },
+      {
+        "episode": 3,
+        "name": "SN Dat",
+        "fault_free": false,
+        "median_abs_mean_z": 0.20490854484343773,
+        "p90_abs_mean_z": 0.47511264876329373,
+        "share_abs_mean_z_gt_1": 0.023809523809523808,
+        "median_std_ratio": 0.8943865173895693,
+        "per_metric_median_abs_mean_z": {
+          "cpu_usage_system": 0.05304721407418045,
+          "cpu_usage_total": 0.24964783258697232,
+          "cpu_usage_user": 0.04432687338110128,
+          "memory_usage": 0.43292440352419986,
+          "memory_working_set": 0.42907626889064093,
+          "rx_bytes": 0.22345371077753268,
+          "tx_bytes": 0.22874687879099811
+        }
+      },
+      {
+        "episode": 4,
+        "name": "SN Dat",
+        "fault_free": true,
+        "median_abs_mean_z": 0.4197948563713787,
+        "p90_abs_mean_z": 0.8472262691124094,
+        "share_abs_mean_z_gt_1": 0.0,
+        "median_std_ratio": 0.8592667599929243,
+        "per_metric_median_abs_mean_z": {
+          "cpu_usage_system": 0.08849327576859689,
+          "cpu_usage_total": 0.4477679285928903,
+          "cpu_usage_user": 0.05973175552657234,
+          "memory_usage": 0.8196259899603144,
+          "memory_working_set": 0.7997347905978466,
+          "rx_bytes": 0.371566931446665,
+          "tx_bytes": 0.4064342544960899
+        }
+      },
+      {
+        "episode": 5,
+        "name": "SN Dat",
+        "fault_free": true,
+        "median_abs_mean_z": 0.39692106269982685,
+        "p90_abs_mean_z": 0.8510721991371382,
+        "share_abs_mean_z_gt_1": 0.0,
+        "median_std_ratio": 0.8830552824029837,
+        "per_metric_median_abs_mean_z": {
+          "cpu_usage_system": 0.10052542839998205,
+          "cpu_usage_total": 0.4544618151881916,
+          "cpu_usage_user": 0.07404676411211697,
+          "memory_usage": 0.8360520579146714,
+          "memory_working_set": 0.8156502506071073,
+          "rx_bytes": 0.3774415876932453,
+          "tx_bytes": 0.4055988046875648
+        }
+      },
+      {
+        "episode": 6,
+        "name": "SN Dat",
+        "fault_free": true,
+        "median_abs_mean_z": 0.3958152825757868,
+        "p90_abs_mean_z": 0.855375031273731,
+        "share_abs_mean_z_gt_1": 0.0,
+        "median_std_ratio": 0.886006836191082,
+        "per_metric_median_abs_mean_z": {
+          "cpu_usage_system": 0.07495836037780937,
+          "cpu_usage_total": 0.4307111374621761,
+          "cpu_usage_user": 0.08479433162957463,
+          "memory_usage": 0.8526814804470554,
+          "memory_working_set": 0.8285953959167387,
+          "rx_bytes": 0.36078234856287306,
+          "tx_bytes": 0.39774673917568526
+        }
+      },
+      {
+        "episode": 7,
+        "name": "TT Dat",
+        "fault_free": false,
+        "median_abs_mean_z": 0.01578574979281372,
+        "p90_abs_mean_z": 1.2961063953693925,
+        "share_abs_mean_z_gt_1": 0.15873015873015872,
+        "median_std_ratio": 0.8456945517644258,
+        "per_metric_median_abs_mean_z": {
+          "cpu_usage_system": 0.009334955422079563,
+          "cpu_usage_total": 0.019232451695554233,
+          "cpu_usage_user": 0.007093623043145817,
+          "memory_usage": 1.1658403218136848,
+          "memory_working_set": 1.1677527268226628,
+          "rx_bytes": 0.0071300506264990165,
+          "tx_bytes": 0.00835240128212268
+        }
+      },
+      {
+        "episode": 8,
+        "name": "TT Dat",
+        "fault_free": false,
+        "median_abs_mean_z": 0.01959646041392364,
+        "p90_abs_mean_z": 1.0585893799106119,
+        "share_abs_mean_z_gt_1": 0.12698412698412698,
+        "median_std_ratio": 0.8519719966940958,
+        "per_metric_median_abs_mean_z": {
+          "cpu_usage_system": 0.009363098972163171,
+          "cpu_usage_total": 0.017075411193399673,
+          "cpu_usage_user": 0.011945647902635317,
+          "memory_usage": 0.887472436945014,
+          "memory_working_set": 0.887174186876702,
+          "rx_bytes": 0.010659711118765566,
+          "tx_bytes": 0.016529441927567293
+        }
+      },
+      {
+        "episode": 9,
+        "name": "TT Dat",
+        "fault_free": false,
+        "median_abs_mean_z": 0.017127526805361483,
+        "p90_abs_mean_z": 0.9212729891146108,
+        "share_abs_mean_z_gt_1": 0.07407407407407407,
+        "median_std_ratio": 0.8460633773574744,
+        "per_metric_median_abs_mean_z": {
+          "cpu_usage_system": 0.01238404982357675,
+          "cpu_usage_total": 0.018326616830610813,
+          "cpu_usage_user": 0.006240824941109386,
+          "memory_usage": 0.8324214884239295,
+          "memory_working_set": 0.8320661487206279,
+          "rx_bytes": 0.009426269702974159,
+          "tx_bytes": 0.010483671698053925
+        }
+      },
+      {
+        "episode": 10,
+        "name": "TT Dat",
+        "fault_free": false,
+        "median_abs_mean_z": 0.04803224751274175,
+        "p90_abs_mean_z": 0.8951882823236146,
+        "share_abs_mean_z_gt_1": 0.06349206349206349,
+        "median_std_ratio": 0.7335458839817162,
+        "per_metric_median_abs_mean_z": {
+          "cpu_usage_system": 0.01678207552134417,
+          "cpu_usage_total": 0.04689868591532395,
+          "cpu_usage_user": 0.012379767164735989,
+          "memory_usage": 0.6958037918748973,
+          "memory_working_set": 0.6957169496850575,
+          "rx_bytes": 0.04976591561346906,
+          "tx_bytes": 0.040672994807168766
+        }
+      },
+      {
+        "episode": 11,
+        "name": "TT Dat",
+        "fault_free": false,
+        "median_abs_mean_z": 0.014148977031162153,
+        "p90_abs_mean_z": 0.7355244043041526,
+        "share_abs_mean_z_gt_1": 0.021164021164021163,
+        "median_std_ratio": 0.8938793941554272,
+        "per_metric_median_abs_mean_z": {
+          "cpu_usage_system": 0.011279537137337778,
+          "cpu_usage_total": 0.0246144498768429,
+          "cpu_usage_user": 0.008682485195130036,
+          "memory_usage": 0.6746255964392365,
+          "memory_working_set": 0.6746279636754331,
+          "rx_bytes": 0.00774807010374031,
+          "tx_bytes": 0.005686280239863016
+        }
+      },
+      {
+        "episode": 12,
+        "name": "TT Dat",
+        "fault_free": false,
+        "median_abs_mean_z": 0.015939428159296304,
+        "p90_abs_mean_z": 0.6959528686646392,
+        "share_abs_mean_z_gt_1": 0.031746031746031744,
+        "median_std_ratio": 0.9101818443962134,
+        "per_metric_median_abs_mean_z": {
+          "cpu_usage_system": 0.011639296383972781,
+          "cpu_usage_total": 0.01763032440299733,
+          "cpu_usage_user": 0.006947342219413614,
+          "memory_usage": 0.592112846835094,
+          "memory_working_set": 0.592112846835094,
+          "rx_bytes": 0.008673761286821624,
+          "tx_bytes": 0.006793006048961181
+        }
+      },
+      {
+        "episode": 13,
+        "name": "TT Dat",
+        "fault_free": false,
+        "median_abs_mean_z": 0.017864901875858246,
+        "p90_abs_mean_z": 0.7274421434411027,
+        "share_abs_mean_z_gt_1": 0.042328042328042326,
+        "median_std_ratio": 0.939122971754144,
+        "per_metric_median_abs_mean_z": {
+          "cpu_usage_system": 0.012634886900627253,
+          "cpu_usage_total": 0.024145793632460777,
+          "cpu_usage_user": 0.006922470284691129,
+          "memory_usage": 0.592112846835094,
+          "memory_working_set": 0.592112846835094,
+          "rx_bytes": 0.009563207497112711,
+          "tx_bytes": 0.008243387248493286
+        }
+      },
+      {
+        "episode": 14,
+        "name": "TT Dat",
+        "fault_free": false,
+        "median_abs_mean_z": 0.018274011176027994,
+        "p90_abs_mean_z": 0.750438167901258,
+        "share_abs_mean_z_gt_1": 0.05291005291005291,
+        "median_std_ratio": 0.9114842459538874,
+        "per_metric_median_abs_mean_z": {
+          "cpu_usage_system": 0.014282604095801102,
+          "cpu_usage_total": 0.030892859823004774,
+          "cpu_usage_user": 0.006620536095280329,
+          "memory_usage": 0.6008733688260574,
+          "memory_working_set": 0.6008733887275785,
+          "rx_bytes": 0.007646367848883131,
+          "tx_bytes": 0.006660633347782846
+        }
+      },
+      {
+        "episode": 15,
+        "name": "TT Dat",
+        "fault_free": false,
+        "median_abs_mean_z": 0.018630101692174696,
+        "p90_abs_mean_z": 0.8816428590607424,
+        "share_abs_mean_z_gt_1": 0.07407407407407407,
+        "median_std_ratio": 0.8149521401180375,
+        "per_metric_median_abs_mean_z": {
+          "cpu_usage_system": 0.010351407392604999,
+          "cpu_usage_total": 0.024003409257190193,
+          "cpu_usage_user": 0.012038137442466552,
+          "memory_usage": 0.6959562544850062,
+          "memory_working_set": 0.6959520222095475,
+          "rx_bytes": 0.008370141004324868,
+          "tx_bytes": 0.01220836519787607
+        }
+      },
+      {
+        "episode": 16,
+        "name": "TT Dat",
+        "fault_free": true,
+        "median_abs_mean_z": 0.03469191605846671,
+        "p90_abs_mean_z": 1.32223377232952,
+        "share_abs_mean_z_gt_1": 0.15873015873015872,
+        "median_std_ratio": 0.9756749695217953,
+        "per_metric_median_abs_mean_z": {
+          "cpu_usage_system": 0.03865330181838173,
+          "cpu_usage_total": 0.06936120205479243,
+          "cpu_usage_user": 0.010350280561498136,
+          "memory_usage": 1.1363017661482044,
+          "memory_working_set": 1.1364849454703188,
+          "rx_bytes": 0.02231386624846476,
+          "tx_bytes": 0.015507075666945067
+        }
+      },
+      {
+        "episode": 17,
+        "name": "TT Dat",
+        "fault_free": true,
+        "median_abs_mean_z": 0.03474057853862372,
+        "p90_abs_mean_z": 1.5629509752130428,
+        "share_abs_mean_z_gt_1": 0.1693121693121693,
+        "median_std_ratio": 0.9984343290279222,
+        "per_metric_median_abs_mean_z": {
+          "cpu_usage_system": 0.03587050042189027,
+          "cpu_usage_total": 0.06693066060415036,
+          "cpu_usage_user": 0.01932148273887219,
+          "memory_usage": 1.296948342423114,
+          "memory_working_set": 1.2975323091657445,
+          "rx_bytes": 0.018538731572496355,
+          "tx_bytes": 0.011707939208382446
+        }
+      }
+    ]
+  },
+  "label_noise": {
+    "scores": "current all-faults forest, out-of-fold over 6 episode folds (episode_id % 6)",
+    "per_type": {
+      "cpu_load": {
+        "n": 329,
+        "auroc_vs_normal": 0.9995682166282367
+      },
+      "network_delay": {
+        "n": 333,
+        "auroc_vs_normal": 0.844461567906181
+      },
+      "network_loss": {
+        "n": 329,
+        "auroc_vs_normal": 0.8323296823926405
+      }
+    },
+    "in_scope_vs_normal": 0.9995682166282367,
+    "out_of_scope_vs_normal": 0.838432277371506,
+    "in_scope_vs_out_of_scope": 0.9795751108825609,
+    "n_in_scope": 329,
+    "n_out_of_scope": 662,
+    "n_normal": 34268,
+    "mean_score": {
+      "normal": 0.1692796621617528,
+      "cpu_load": 0.9783835254951672,
+      "network_delay": 0.5249619814344193,
+      "network_loss": 0.48043092547199534
+    }
+  }
+}

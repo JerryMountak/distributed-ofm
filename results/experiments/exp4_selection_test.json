@@ -1,0 +1,4658 @@
+{
+  "full_ample": {
+    "runs_done": 32,
+    "runs_planned": 32,
+    "switch": "full",
+    "rate_bytes_per_s": 30000,
+    "routine_interval_s": 60,
+    "runs": [
+      {
+        "run": "runs/arms/full_ample/test/e8_i1_o0",
+        "episode": 8,
+        "case": {
+          "injection": 1,
+          "offset_step": 0,
+          "offset_s": 12.61,
+          "start_s": 615.0,
+          "duration_s": 402.61,
+          "round_phase_ms": 30000,
+          "diagnosed": {
+            "32": 1
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 403.625,
+        "faults": [
+          {
+            "service": 32,
+            "name": "ts-user-service",
+            "type": "network_delay",
+            "t_f_ms": 102610,
+            "end_ms": 702610,
+            "correct_ms": 120056,
+            "delay_s": 17.446
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 162
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 162
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 3,
+          "escalation/logs": 3,
+          "escalation/traces": 3
+        },
+        "edge_ms": {
+          "detector": 2396.4,
+          "controller": 0.7,
+          "mantis": 0.4,
+          "features": 0.4,
+          "projector": 195.2,
+          "quantize": 87.7
+        },
+        "healthy_s": 103,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i1_o1",
+        "episode": 8,
+        "case": {
+          "injection": 1,
+          "offset_step": 1,
+          "offset_s": 27.61,
+          "start_s": 615.0,
+          "duration_s": 402.61,
+          "round_phase_ms": 15000,
+          "diagnosed": {
+            "32": 1
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 403.624,
+        "faults": [
+          {
+            "service": 32,
+            "name": "ts-user-service",
+            "type": "network_delay",
+            "t_f_ms": 102610,
+            "end_ms": 702610,
+            "correct_ms": 105068,
+            "delay_s": 2.458
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 162
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 162
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 3,
+          "escalation/logs": 3,
+          "escalation/traces": 3
+        },
+        "edge_ms": {
+          "detector": 2624.4,
+          "controller": 0.6,
+          "mantis": 0.4,
+          "features": 0.7,
+          "projector": 238.3,
+          "quantize": 106.4
+        },
+        "healthy_s": 103,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i1_o2",
+        "episode": 8,
+        "case": {
+          "injection": 1,
+          "offset_step": 2,
+          "offset_s": 42.61,
+          "start_s": 615.0,
+          "duration_s": 402.61,
+          "round_phase_ms": 0,
+          "diagnosed": {
+            "32": 1
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 403.624,
+        "faults": [
+          {
+            "service": 32,
+            "name": "ts-user-service",
+            "type": "network_delay",
+            "t_f_ms": 102610,
+            "end_ms": 702610,
+            "correct_ms": 105065,
+            "delay_s": 2.455
+          }
+        ],
+        "bytes": {
+          "routine": 5130,
+          "escalation": 162
+        },
+        "bytes_delivered": {
+          "routine": 5130,
+          "escalation": 162
+        },
+        "encoder_runs": {
+          "routine/metrics": 135,
+          "routine/logs": 135,
+          "routine/traces": 135,
+          "escalation/metrics": 3,
+          "escalation/logs": 3,
+          "escalation/traces": 3
+        },
+        "edge_ms": {
+          "controller": 0.8,
+          "mantis": 0.5,
+          "features": 0.9,
+          "projector": 342.9,
+          "quantize": 151.8,
+          "detector": 2622.2
+        },
+        "healthy_s": 103,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i1_o3",
+        "episode": 8,
+        "case": {
+          "injection": 1,
+          "offset_step": 3,
+          "offset_s": 57.61,
+          "start_s": 615.0,
+          "duration_s": 402.61,
+          "round_phase_ms": 45000,
+          "diagnosed": {
+            "32": 1
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 403.624,
+        "faults": [
+          {
+            "service": 32,
+            "name": "ts-user-service",
+            "type": "network_delay",
+            "t_f_ms": 102610,
+            "end_ms": 702610,
+            "correct_ms": 135011,
+            "delay_s": 32.401
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 1224
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 1224
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 26,
+          "escalation/logs": 26,
+          "escalation/traces": 26
+        },
+        "edge_ms": {
+          "detector": 2408.1,
+          "controller": 0.9,
+          "mantis": 0.3,
+          "features": 0.6,
+          "projector": 226.9,
+          "quantize": 100.6
+        },
+        "healthy_s": 103,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i2_o0",
+        "episode": 8,
+        "case": {
+          "injection": 2,
+          "offset_step": 0,
+          "offset_s": 1.937,
+          "start_s": 1320.0,
+          "duration_s": 421.937,
+          "round_phase_ms": 0,
+          "diagnosed": {
+            "32": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 422.94,
+        "faults": [
+          {
+            "service": 32,
+            "name": "ts-user-service",
+            "type": "network_loss",
+            "t_f_ms": 121937,
+            "end_ms": 721937,
+            "correct_ms": 210008,
+            "delay_s": 88.071
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 702
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 702
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 13,
+          "escalation/logs": 13,
+          "escalation/traces": 13
+        },
+        "edge_ms": {
+          "controller": 0.8,
+          "mantis": 0.4,
+          "features": 0.7,
+          "projector": 283.8,
+          "quantize": 125.7,
+          "detector": 2571.3
+        },
+        "healthy_s": 122,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i2_o1",
+        "episode": 8,
+        "case": {
+          "injection": 2,
+          "offset_step": 1,
+          "offset_s": 16.937,
+          "start_s": 1320.0,
+          "duration_s": 421.937,
+          "round_phase_ms": 45000,
+          "diagnosed": {
+            "32": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 422.94,
+        "faults": [
+          {
+            "service": 32,
+            "name": "ts-user-service",
+            "type": "network_loss",
+            "t_f_ms": 121937,
+            "end_ms": 721937,
+            "correct_ms": 255112,
+            "delay_s": 133.175
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 864
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 864
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 16,
+          "escalation/logs": 16,
+          "escalation/traces": 16
+        },
+        "edge_ms": {
+          "detector": 2867.6,
+          "controller": 0.7,
+          "mantis": 0.3,
+          "features": 0.5,
+          "projector": 212.0,
+          "quantize": 93.2
+        },
+        "healthy_s": 122,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i2_o2",
+        "episode": 8,
+        "case": {
+          "injection": 2,
+          "offset_step": 2,
+          "offset_s": 31.937,
+          "start_s": 1320.0,
+          "duration_s": 421.937,
+          "round_phase_ms": 30000,
+          "diagnosed": {
+            "32": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 422.94,
+        "faults": [
+          {
+            "service": 32,
+            "name": "ts-user-service",
+            "type": "network_loss",
+            "t_f_ms": 121937,
+            "end_ms": 721937,
+            "correct_ms": 240144,
+            "delay_s": 118.207
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 1188
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 1188
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 22,
+          "escalation/logs": 22,
+          "escalation/traces": 22
+        },
+        "edge_ms": {
+          "detector": 2924.8,
+          "controller": 0.9,
+          "mantis": 0.4,
+          "features": 0.8,
+          "projector": 290.5,
+          "quantize": 128.2
+        },
+        "healthy_s": 122,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i2_o3",
+        "episode": 8,
+        "case": {
+          "injection": 2,
+          "offset_step": 3,
+          "offset_s": 46.937,
+          "start_s": 1320.0,
+          "duration_s": 421.937,
+          "round_phase_ms": 15000,
+          "diagnosed": {
+            "32": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 422.941,
+        "faults": [
+          {
+            "service": 32,
+            "name": "ts-user-service",
+            "type": "network_loss",
+            "t_f_ms": 121937,
+            "end_ms": 721937,
+            "correct_ms": 150186,
+            "delay_s": 28.249
+          }
+        ],
+        "bytes": {
+          "routine": 5130,
+          "escalation": 1782
+        },
+        "bytes_delivered": {
+          "routine": 5130,
+          "escalation": 1782
+        },
+        "encoder_runs": {
+          "routine/metrics": 135,
+          "routine/logs": 135,
+          "routine/traces": 135,
+          "escalation/metrics": 38,
+          "escalation/logs": 38,
+          "escalation/traces": 38
+        },
+        "edge_ms": {
+          "detector": 1553.8,
+          "controller": 1.8,
+          "mantis": 0.6,
+          "features": 0.8,
+          "projector": 344.2,
+          "quantize": 150.5
+        },
+        "healthy_s": 122,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i3_o0",
+        "episode": 8,
+        "case": {
+          "injection": 3,
+          "offset_step": 0,
+          "offset_s": 11.838,
+          "start_s": 2055.0,
+          "duration_s": 401.838,
+          "round_phase_ms": 30000,
+          "diagnosed": {
+            "32": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 402.851,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "cpu_load",
+            "t_f_ms": 101838,
+            "end_ms": 701838,
+            "correct_ms": 120102,
+            "delay_s": 18.264
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "alarm": 17,
+          "escalation": 378
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "alarm": 17,
+          "escalation": 378
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 7,
+          "escalation/logs": 7,
+          "escalation/traces": 7
+        },
+        "edge_ms": {
+          "detector": 2684.6,
+          "controller": 0.5,
+          "mantis": 0.2,
+          "features": 0.4,
+          "projector": 141.9,
+          "quantize": 60.8
+        },
+        "healthy_s": 102,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i3_o1",
+        "episode": 8,
+        "case": {
+          "injection": 3,
+          "offset_step": 1,
+          "offset_s": 26.838,
+          "start_s": 2055.0,
+          "duration_s": 401.838,
+          "round_phase_ms": 15000,
+          "diagnosed": {
+            "32": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 402.851,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "cpu_load",
+            "t_f_ms": 101838,
+            "end_ms": 701838,
+            "correct_ms": 120129,
+            "delay_s": 18.291
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "alarm": 17,
+          "escalation": 432
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 432,
+          "alarm": 17
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 8,
+          "escalation/logs": 8,
+          "escalation/traces": 8
+        },
+        "edge_ms": {
+          "detector": 2831.7,
+          "controller": 0.7,
+          "mantis": 0.4,
+          "features": 0.8,
+          "projector": 238.3,
+          "quantize": 105.6
+        },
+        "healthy_s": 102,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i3_o2",
+        "episode": 8,
+        "case": {
+          "injection": 3,
+          "offset_step": 2,
+          "offset_s": 41.838,
+          "start_s": 2055.0,
+          "duration_s": 401.838,
+          "round_phase_ms": 0,
+          "diagnosed": {
+            "32": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 402.852,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "cpu_load",
+            "t_f_ms": 101838,
+            "end_ms": 701838,
+            "correct_ms": 120114,
+            "delay_s": 18.276
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 630,
+          "alarm": 17
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 630,
+          "alarm": 17
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 12,
+          "escalation/logs": 12,
+          "escalation/traces": 12
+        },
+        "edge_ms": {
+          "controller": 0.7,
+          "mantis": 0.4,
+          "features": 0.8,
+          "projector": 272.1,
+          "quantize": 119.9,
+          "detector": 2604.1
+        },
+        "healthy_s": 102,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i3_o3",
+        "episode": 8,
+        "case": {
+          "injection": 3,
+          "offset_step": 3,
+          "offset_s": 56.838,
+          "start_s": 2055.0,
+          "duration_s": 401.838,
+          "round_phase_ms": 45000,
+          "diagnosed": {
+            "32": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 402.856,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "cpu_load",
+            "t_f_ms": 101838,
+            "end_ms": 701838,
+            "correct_ms": 120084,
+            "delay_s": 18.246
+          }
+        ],
+        "bytes": {
+          "routine": 5130,
+          "alarm": 17,
+          "escalation": 108
+        },
+        "bytes_delivered": {
+          "routine": 5130,
+          "alarm": 17,
+          "escalation": 108
+        },
+        "encoder_runs": {
+          "routine/metrics": 135,
+          "routine/logs": 135,
+          "routine/traces": 135,
+          "escalation/metrics": 2,
+          "escalation/logs": 2,
+          "escalation/traces": 2
+        },
+        "edge_ms": {
+          "detector": 2213.4,
+          "controller": 0.5,
+          "mantis": 0.2,
+          "features": 0.3,
+          "projector": 112.9,
+          "quantize": 47.9
+        },
+        "healthy_s": 102,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i4_o0",
+        "episode": 8,
+        "case": {
+          "injection": 4,
+          "offset_step": 0,
+          "offset_s": 6.223,
+          "start_s": 2760.0,
+          "duration_s": 411.223,
+          "round_phase_ms": 45000,
+          "diagnosed": {
+            "16": 1
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 412.232,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "network_delay",
+            "t_f_ms": 111223,
+            "end_ms": 711223,
+            "correct_ms": 135076,
+            "delay_s": 23.853
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 1566
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 1566
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 36,
+          "escalation/logs": 36,
+          "escalation/traces": 36
+        },
+        "edge_ms": {
+          "detector": 2720.1,
+          "controller": 0.7,
+          "mantis": 0.3,
+          "features": 0.4,
+          "projector": 164.4,
+          "quantize": 72.2
+        },
+        "healthy_s": 112,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i4_o1",
+        "episode": 8,
+        "case": {
+          "injection": 4,
+          "offset_step": 1,
+          "offset_s": 21.223,
+          "start_s": 2760.0,
+          "duration_s": 411.223,
+          "round_phase_ms": 30000,
+          "diagnosed": {
+            "16": 1
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 412.232,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "network_delay",
+            "t_f_ms": 111223,
+            "end_ms": 711223,
+            "correct_ms": 120063,
+            "delay_s": 8.84
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 1188
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 1188
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 25,
+          "escalation/logs": 25,
+          "escalation/traces": 25
+        },
+        "edge_ms": {
+          "detector": 2732.8,
+          "controller": 0.8,
+          "mantis": 0.4,
+          "features": 0.7,
+          "projector": 253.5,
+          "quantize": 112.5
+        },
+        "healthy_s": 112,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i4_o2",
+        "episode": 8,
+        "case": {
+          "injection": 4,
+          "offset_step": 2,
+          "offset_s": 36.223,
+          "start_s": 2760.0,
+          "duration_s": 411.223,
+          "round_phase_ms": 15000,
+          "diagnosed": {
+            "16": 1
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 412.231,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "network_delay",
+            "t_f_ms": 111223,
+            "end_ms": 711223,
+            "correct_ms": 120073,
+            "delay_s": 8.85
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 3060
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 3060
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 71,
+          "escalation/logs": 71,
+          "escalation/traces": 71
+        },
+        "edge_ms": {
+          "detector": 2584.2,
+          "controller": 1.3,
+          "mantis": 0.6,
+          "features": 1.1,
+          "projector": 381.7,
+          "quantize": 173.2
+        },
+        "healthy_s": 112,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i4_o3",
+        "episode": 8,
+        "case": {
+          "injection": 4,
+          "offset_step": 3,
+          "offset_s": 51.223,
+          "start_s": 2760.0,
+          "duration_s": 411.223,
+          "round_phase_ms": 0,
+          "diagnosed": {
+            "16": 1
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 412.23,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "network_delay",
+            "t_f_ms": 111223,
+            "end_ms": 711223,
+            "correct_ms": null,
+            "delay_s": null
+          }
+        ],
+        "bytes": {
+          "routine": 5130,
+          "escalation": 990
+        },
+        "bytes_delivered": {
+          "routine": 5130,
+          "escalation": 990
+        },
+        "encoder_runs": {
+          "routine/metrics": 135,
+          "routine/logs": 135,
+          "routine/traces": 135,
+          "escalation/metrics": 22,
+          "escalation/logs": 22,
+          "escalation/traces": 22
+        },
+        "edge_ms": {
+          "controller": 1.0,
+          "mantis": 0.5,
+          "features": 1.0,
+          "projector": 347.5,
+          "quantize": 153.7,
+          "detector": 2729.8
+        },
+        "healthy_s": 112,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i5_o0",
+        "episode": 8,
+        "case": {
+          "injection": 5,
+          "offset_step": 0,
+          "offset_s": 10.67,
+          "start_s": 3480.0,
+          "duration_s": 415.67,
+          "round_phase_ms": 45000,
+          "diagnosed": {
+            "16": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 416.682,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "network_loss",
+            "t_f_ms": 115670,
+            "end_ms": 715670,
+            "correct_ms": null,
+            "delay_s": null
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 864
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 864
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 17,
+          "escalation/logs": 17,
+          "escalation/traces": 17
+        },
+        "edge_ms": {
+          "detector": 2630.8,
+          "controller": 0.6,
+          "mantis": 0.2,
+          "features": 0.4,
+          "projector": 171.3,
+          "quantize": 72.9
+        },
+        "healthy_s": 116,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i5_o1",
+        "episode": 8,
+        "case": {
+          "injection": 5,
+          "offset_step": 1,
+          "offset_s": 25.67,
+          "start_s": 3480.0,
+          "duration_s": 415.67,
+          "round_phase_ms": 30000,
+          "diagnosed": {
+            "16": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 416.682,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "network_loss",
+            "t_f_ms": 115670,
+            "end_ms": 715670,
+            "correct_ms": null,
+            "delay_s": null
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 846
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 846
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 17,
+          "escalation/logs": 17,
+          "escalation/traces": 17
+        },
+        "edge_ms": {
+          "detector": 2439.1,
+          "controller": 0.7,
+          "mantis": 0.3,
+          "features": 0.4,
+          "projector": 164.1,
+          "quantize": 71.1
+        },
+        "healthy_s": 116,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i5_o2",
+        "episode": 8,
+        "case": {
+          "injection": 5,
+          "offset_step": 2,
+          "offset_s": 40.67,
+          "start_s": 3480.0,
+          "duration_s": 415.67,
+          "round_phase_ms": 15000,
+          "diagnosed": {
+            "16": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 416.683,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "network_loss",
+            "t_f_ms": 115670,
+            "end_ms": 715670,
+            "correct_ms": null,
+            "delay_s": null
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 486
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 486
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 9,
+          "escalation/logs": 9,
+          "escalation/traces": 9
+        },
+        "edge_ms": {
+          "detector": 1310.0,
+          "controller": 0.5,
+          "mantis": 0.2,
+          "features": 0.2,
+          "projector": 107.9,
+          "quantize": 45.0
+        },
+        "healthy_s": 116,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i5_o3",
+        "episode": 8,
+        "case": {
+          "injection": 5,
+          "offset_step": 3,
+          "offset_s": 55.67,
+          "start_s": 3480.0,
+          "duration_s": 415.67,
+          "round_phase_ms": 0,
+          "diagnosed": {
+            "16": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 416.682,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "network_loss",
+            "t_f_ms": 115670,
+            "end_ms": 715670,
+            "correct_ms": null,
+            "delay_s": null
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 486
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 486
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 9,
+          "escalation/logs": 9,
+          "escalation/traces": 9
+        },
+        "edge_ms": {
+          "controller": 0.5,
+          "mantis": 0.3,
+          "features": 0.5,
+          "projector": 183.3,
+          "quantize": 80.7,
+          "detector": 2699.7
+        },
+        "healthy_s": 116,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i6_o0",
+        "episode": 8,
+        "case": {
+          "injection": 6,
+          "offset_step": 0,
+          "offset_s": 5.608,
+          "start_s": 4200.0,
+          "duration_s": 410.608,
+          "round_phase_ms": 45000,
+          "diagnosed": {
+            "16": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 411.615,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "cpu_load",
+            "t_f_ms": 110608,
+            "end_ms": 710608,
+            "correct_ms": 135117,
+            "delay_s": 24.509
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 378,
+          "alarm": 17
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "alarm": 17,
+          "escalation": 378
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 7,
+          "escalation/logs": 7,
+          "escalation/traces": 7
+        },
+        "edge_ms": {
+          "detector": 2818.9,
+          "controller": 0.6,
+          "mantis": 0.3,
+          "features": 0.6,
+          "projector": 246.3,
+          "quantize": 108.3
+        },
+        "healthy_s": 111,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i6_o1",
+        "episode": 8,
+        "case": {
+          "injection": 6,
+          "offset_step": 1,
+          "offset_s": 20.608,
+          "start_s": 4200.0,
+          "duration_s": 410.608,
+          "round_phase_ms": 30000,
+          "diagnosed": {
+            "16": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 411.615,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "cpu_load",
+            "t_f_ms": 110608,
+            "end_ms": 710608,
+            "correct_ms": 135112,
+            "delay_s": 24.504
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 432,
+          "alarm": 17
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 432,
+          "alarm": 17
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 8,
+          "escalation/logs": 8,
+          "escalation/traces": 8
+        },
+        "edge_ms": {
+          "detector": 2609.6,
+          "controller": 0.9,
+          "mantis": 0.4,
+          "features": 0.8,
+          "projector": 261.9,
+          "quantize": 117.3
+        },
+        "healthy_s": 111,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i6_o2",
+        "episode": 8,
+        "case": {
+          "injection": 6,
+          "offset_step": 2,
+          "offset_s": 35.608,
+          "start_s": 4200.0,
+          "duration_s": 410.608,
+          "round_phase_ms": 15000,
+          "diagnosed": {
+            "16": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 411.614,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "cpu_load",
+            "t_f_ms": 110608,
+            "end_ms": 710608,
+            "correct_ms": 135145,
+            "delay_s": 24.537
+          }
+        ],
+        "bytes": {
+          "routine": 6156,
+          "escalation": 378,
+          "alarm": 17
+        },
+        "bytes_delivered": {
+          "routine": 6156,
+          "escalation": 378,
+          "alarm": 17
+        },
+        "encoder_runs": {
+          "routine/metrics": 162,
+          "routine/logs": 162,
+          "routine/traces": 162,
+          "escalation/metrics": 7,
+          "escalation/logs": 7,
+          "escalation/traces": 7
+        },
+        "edge_ms": {
+          "detector": 2778.6,
+          "controller": 1.0,
+          "mantis": 0.6,
+          "features": 1.1,
+          "projector": 404.6,
+          "quantize": 176.9
+        },
+        "healthy_s": 111,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i6_o3",
+        "episode": 8,
+        "case": {
+          "injection": 6,
+          "offset_step": 3,
+          "offset_s": 50.608,
+          "start_s": 4200.0,
+          "duration_s": 410.608,
+          "round_phase_ms": 0,
+          "diagnosed": {
+            "16": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 411.615,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "cpu_load",
+            "t_f_ms": 110608,
+            "end_ms": 710608,
+            "correct_ms": 135077,
+            "delay_s": 24.469
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 702,
+          "alarm": 17
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 702,
+          "alarm": 17
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 13,
+          "escalation/logs": 13,
+          "escalation/traces": 13
+        },
+        "edge_ms": {
+          "controller": 0.7,
+          "mantis": 0.3,
+          "features": 0.6,
+          "projector": 223.6,
+          "quantize": 101.2,
+          "detector": 2817.3
+        },
+        "healthy_s": 111,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i7_o0",
+        "episode": 8,
+        "case": {
+          "injection": 7,
+          "offset_step": 0,
+          "offset_s": 14.869,
+          "start_s": 4920.0,
+          "duration_s": 404.869,
+          "round_phase_ms": 30000,
+          "diagnosed": {
+            "15": 1
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 405.87,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "network_delay",
+            "t_f_ms": 104869,
+            "end_ms": 704869,
+            "correct_ms": 120070,
+            "delay_s": 15.201
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 324
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 324
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 6,
+          "escalation/logs": 6,
+          "escalation/traces": 6
+        },
+        "edge_ms": {
+          "detector": 2805.1,
+          "controller": 0.6,
+          "mantis": 0.3,
+          "features": 0.7,
+          "projector": 224.8,
+          "quantize": 96.6
+        },
+        "healthy_s": 105,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i7_o1",
+        "episode": 8,
+        "case": {
+          "injection": 7,
+          "offset_step": 1,
+          "offset_s": 29.869,
+          "start_s": 4920.0,
+          "duration_s": 404.869,
+          "round_phase_ms": 15000,
+          "diagnosed": {
+            "15": 1
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 405.871,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "network_delay",
+            "t_f_ms": 104869,
+            "end_ms": 704869,
+            "correct_ms": 165006,
+            "delay_s": 60.137
+          }
+        ],
+        "bytes": {
+          "routine": 5130,
+          "escalation": 432
+        },
+        "bytes_delivered": {
+          "routine": 5130,
+          "escalation": 432
+        },
+        "encoder_runs": {
+          "routine/metrics": 135,
+          "routine/logs": 135,
+          "routine/traces": 135,
+          "escalation/metrics": 8,
+          "escalation/logs": 8,
+          "escalation/traces": 8
+        },
+        "edge_ms": {
+          "detector": 2399.0,
+          "controller": 0.9,
+          "mantis": 0.4,
+          "features": 0.5,
+          "projector": 221.5,
+          "quantize": 96.8
+        },
+        "healthy_s": 105,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i7_o2",
+        "episode": 8,
+        "case": {
+          "injection": 7,
+          "offset_step": 2,
+          "offset_s": 44.869,
+          "start_s": 4920.0,
+          "duration_s": 404.869,
+          "round_phase_ms": 0,
+          "diagnosed": {
+            "15": 1
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 405.871,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "network_delay",
+            "t_f_ms": 104869,
+            "end_ms": 704869,
+            "correct_ms": 105053,
+            "delay_s": 0.184
+          }
+        ],
+        "bytes": {
+          "routine": 5130,
+          "escalation": 162
+        },
+        "bytes_delivered": {
+          "routine": 5130,
+          "escalation": 162
+        },
+        "encoder_runs": {
+          "routine/metrics": 135,
+          "routine/logs": 135,
+          "routine/traces": 135,
+          "escalation/metrics": 3,
+          "escalation/logs": 3,
+          "escalation/traces": 3
+        },
+        "edge_ms": {
+          "controller": 0.9,
+          "mantis": 0.5,
+          "features": 0.9,
+          "projector": 323.6,
+          "quantize": 144.3,
+          "detector": 2661.0
+        },
+        "healthy_s": 105,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i7_o3",
+        "episode": 8,
+        "case": {
+          "injection": 7,
+          "offset_step": 3,
+          "offset_s": 59.869,
+          "start_s": 4920.0,
+          "duration_s": 404.869,
+          "round_phase_ms": 45000,
+          "diagnosed": {
+            "15": 1
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 405.891,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "network_delay",
+            "t_f_ms": 104869,
+            "end_ms": 704869,
+            "correct_ms": 135017,
+            "delay_s": 30.148
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 162
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 162
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 3,
+          "escalation/logs": 3,
+          "escalation/traces": 3
+        },
+        "edge_ms": {
+          "detector": 2511.8,
+          "controller": 0.8,
+          "mantis": 0.4,
+          "features": 0.5,
+          "projector": 247.1,
+          "quantize": 103.4
+        },
+        "healthy_s": 105,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i8_o0",
+        "episode": 8,
+        "case": {
+          "injection": 8,
+          "offset_step": 0,
+          "offset_s": 4.353,
+          "start_s": 5625.0,
+          "duration_s": 424.353,
+          "round_phase_ms": 0,
+          "diagnosed": {
+            "15": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 425.358,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "network_loss",
+            "t_f_ms": 124353,
+            "end_ms": 724353,
+            "correct_ms": 210007,
+            "delay_s": 85.654
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 324
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 324
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 6,
+          "escalation/logs": 6,
+          "escalation/traces": 6
+        },
+        "edge_ms": {
+          "controller": 0.7,
+          "mantis": 0.3,
+          "features": 0.6,
+          "projector": 205.4,
+          "quantize": 93.6,
+          "detector": 2765.2
+        },
+        "healthy_s": 125,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i8_o1",
+        "episode": 8,
+        "case": {
+          "injection": 8,
+          "offset_step": 1,
+          "offset_s": 19.353,
+          "start_s": 5625.0,
+          "duration_s": 424.353,
+          "round_phase_ms": 45000,
+          "diagnosed": {
+            "15": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 425.359,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "network_loss",
+            "t_f_ms": 124353,
+            "end_ms": 724353,
+            "correct_ms": 255008,
+            "delay_s": 130.655
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 594
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 594
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 11,
+          "escalation/logs": 11,
+          "escalation/traces": 11
+        },
+        "edge_ms": {
+          "detector": 2949.3,
+          "controller": 0.5,
+          "mantis": 0.2,
+          "features": 0.5,
+          "projector": 176.7,
+          "quantize": 79.3
+        },
+        "healthy_s": 125,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i8_o2",
+        "episode": 8,
+        "case": {
+          "injection": 8,
+          "offset_step": 2,
+          "offset_s": 34.353,
+          "start_s": 5625.0,
+          "duration_s": 424.353,
+          "round_phase_ms": 30000,
+          "diagnosed": {
+            "15": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 425.359,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "network_loss",
+            "t_f_ms": 124353,
+            "end_ms": 724353,
+            "correct_ms": 300009,
+            "delay_s": 175.656
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 4482
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 4482
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 102,
+          "escalation/logs": 102,
+          "escalation/traces": 102
+        },
+        "edge_ms": {
+          "detector": 2371.7,
+          "controller": 1.8,
+          "mantis": 0.5,
+          "features": 0.9,
+          "projector": 341.1,
+          "quantize": 150.2
+        },
+        "healthy_s": 125,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/full_ample/test/e8_i8_o3",
+        "episode": 8,
+        "case": {
+          "injection": 8,
+          "offset_step": 3,
+          "offset_s": 49.353,
+          "start_s": 5625.0,
+          "duration_s": 424.353,
+          "round_phase_ms": 15000,
+          "diagnosed": {
+            "15": 2
+          }
+        },
+        "switch": null,
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 425.359,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "network_loss",
+            "t_f_ms": 124353,
+            "end_ms": 724353,
+            "correct_ms": 225009,
+            "delay_s": 100.656
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 1296
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 1296
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 27,
+          "escalation/logs": 27,
+          "escalation/traces": 27
+        },
+        "edge_ms": {
+          "detector": 2766.0,
+          "controller": 1.1,
+          "mantis": 0.4,
+          "features": 0.7,
+          "projector": 270.2,
+          "quantize": 123.5
+        },
+        "healthy_s": 125,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      }
+    ],
+    "faults": 32,
+    "success_rate": 0.84375,
+    "median_delay_s": 24.504,
+    "bytes": {
+      "routine": 130302,
+      "escalation": 26946,
+      "alarm": 136
+    },
+    "bytes_delivered": {
+      "routine": 130302,
+      "escalation": 26946,
+      "alarm": 136
+    },
+    "encoder_runs": {
+      "routine/metrics": 3429,
+      "routine/logs": 3429,
+      "routine/traces": 3429,
+      "escalation/metrics": 560,
+      "escalation/logs": 560,
+      "escalation/traces": 560
+    },
+    "edge_ms": {
+      "detector": 82402.4,
+      "controller": 26.2,
+      "mantis": 11.9,
+      "features": 20.8,
+      "projector": 7819.5,
+      "quantize": 3451.0
+    },
+    "healthy_escalations_per_hour": {
+      "round": 15.07
+    },
+    "counters_match": true
+  },
+  "fixed_suspects": {
+    "runs_done": 32,
+    "runs_planned": 32,
+    "switch": "fixed_suspects",
+    "rate_bytes_per_s": 30000,
+    "routine_interval_s": 60,
+    "runs": [
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i1_o0",
+        "episode": 8,
+        "case": {
+          "injection": 1,
+          "offset_step": 0,
+          "offset_s": 12.61,
+          "start_s": 615.0,
+          "duration_s": 402.61,
+          "round_phase_ms": 30000,
+          "diagnosed": {
+            "32": 1
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 403.624,
+        "faults": [
+          {
+            "service": 32,
+            "name": "ts-user-service",
+            "type": "network_delay",
+            "t_f_ms": 102610,
+            "end_ms": 702610,
+            "correct_ms": 120044,
+            "delay_s": 17.434
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 162
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 162
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 3,
+          "escalation/logs": 3,
+          "escalation/traces": 3
+        },
+        "edge_ms": {
+          "detector": 1191.0,
+          "controller": 0.3,
+          "mantis": 0.1,
+          "features": 0.2,
+          "projector": 83.2,
+          "quantize": 34.9
+        },
+        "healthy_s": 103,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i1_o1",
+        "episode": 8,
+        "case": {
+          "injection": 1,
+          "offset_step": 1,
+          "offset_s": 27.61,
+          "start_s": 615.0,
+          "duration_s": 402.61,
+          "round_phase_ms": 15000,
+          "diagnosed": {
+            "32": 1
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 403.624,
+        "faults": [
+          {
+            "service": 32,
+            "name": "ts-user-service",
+            "type": "network_delay",
+            "t_f_ms": 102610,
+            "end_ms": 702610,
+            "correct_ms": 105028,
+            "delay_s": 2.418
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 162
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 162
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 3,
+          "escalation/logs": 3,
+          "escalation/traces": 3
+        },
+        "edge_ms": {
+          "detector": 1226.8,
+          "controller": 0.3,
+          "mantis": 0.1,
+          "features": 0.2,
+          "projector": 93.0,
+          "quantize": 36.7
+        },
+        "healthy_s": 103,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i1_o2",
+        "episode": 8,
+        "case": {
+          "injection": 1,
+          "offset_step": 2,
+          "offset_s": 42.61,
+          "start_s": 615.0,
+          "duration_s": 402.61,
+          "round_phase_ms": 0,
+          "diagnosed": {
+            "32": 1
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 403.624,
+        "faults": [
+          {
+            "service": 32,
+            "name": "ts-user-service",
+            "type": "network_delay",
+            "t_f_ms": 102610,
+            "end_ms": 702610,
+            "correct_ms": 105072,
+            "delay_s": 2.462
+          }
+        ],
+        "bytes": {
+          "routine": 5130,
+          "escalation": 162
+        },
+        "bytes_delivered": {
+          "routine": 5130,
+          "escalation": 162
+        },
+        "encoder_runs": {
+          "routine/metrics": 135,
+          "routine/logs": 135,
+          "routine/traces": 135,
+          "escalation/metrics": 3,
+          "escalation/logs": 3,
+          "escalation/traces": 3
+        },
+        "edge_ms": {
+          "controller": 0.5,
+          "mantis": 0.3,
+          "features": 0.5,
+          "projector": 194.2,
+          "quantize": 83.8,
+          "detector": 2369.0
+        },
+        "healthy_s": 103,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i1_o3",
+        "episode": 8,
+        "case": {
+          "injection": 1,
+          "offset_step": 3,
+          "offset_s": 57.61,
+          "start_s": 615.0,
+          "duration_s": 402.61,
+          "round_phase_ms": 45000,
+          "diagnosed": {
+            "32": 1
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 403.624,
+        "faults": [
+          {
+            "service": 32,
+            "name": "ts-user-service",
+            "type": "network_delay",
+            "t_f_ms": 102610,
+            "end_ms": 702610,
+            "correct_ms": 135011,
+            "delay_s": 32.401
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 738
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 738
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 15,
+          "escalation/logs": 15,
+          "escalation/traces": 15
+        },
+        "edge_ms": {
+          "detector": 2928.5,
+          "controller": 0.8,
+          "mantis": 0.4,
+          "features": 0.5,
+          "projector": 201.7,
+          "quantize": 86.7
+        },
+        "healthy_s": 103,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i2_o0",
+        "episode": 8,
+        "case": {
+          "injection": 2,
+          "offset_step": 0,
+          "offset_s": 1.937,
+          "start_s": 1320.0,
+          "duration_s": 421.937,
+          "round_phase_ms": 0,
+          "diagnosed": {
+            "32": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 422.94,
+        "faults": [
+          {
+            "service": 32,
+            "name": "ts-user-service",
+            "type": "network_loss",
+            "t_f_ms": 121937,
+            "end_ms": 721937,
+            "correct_ms": 210008,
+            "delay_s": 88.071
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 594
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 594
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 11,
+          "escalation/logs": 11,
+          "escalation/traces": 11
+        },
+        "edge_ms": {
+          "controller": 0.4,
+          "mantis": 0.1,
+          "features": 0.3,
+          "projector": 107.0,
+          "quantize": 57.1,
+          "detector": 2456.3
+        },
+        "healthy_s": 122,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i2_o1",
+        "episode": 8,
+        "case": {
+          "injection": 2,
+          "offset_step": 1,
+          "offset_s": 16.937,
+          "start_s": 1320.0,
+          "duration_s": 421.937,
+          "round_phase_ms": 45000,
+          "diagnosed": {
+            "32": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 422.94,
+        "faults": [
+          {
+            "service": 32,
+            "name": "ts-user-service",
+            "type": "network_loss",
+            "t_f_ms": 121937,
+            "end_ms": 721937,
+            "correct_ms": 255008,
+            "delay_s": 133.071
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 378
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 378
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 7,
+          "escalation/logs": 7,
+          "escalation/traces": 7
+        },
+        "edge_ms": {
+          "detector": 2372.2,
+          "controller": 0.5,
+          "mantis": 0.2,
+          "features": 0.4,
+          "projector": 137.0,
+          "quantize": 58.4
+        },
+        "healthy_s": 122,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i2_o2",
+        "episode": 8,
+        "case": {
+          "injection": 2,
+          "offset_step": 2,
+          "offset_s": 31.937,
+          "start_s": 1320.0,
+          "duration_s": 421.937,
+          "round_phase_ms": 30000,
+          "diagnosed": {
+            "32": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 422.94,
+        "faults": [
+          {
+            "service": 32,
+            "name": "ts-user-service",
+            "type": "network_loss",
+            "t_f_ms": 121937,
+            "end_ms": 721937,
+            "correct_ms": 360045,
+            "delay_s": 238.108
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 594
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 594
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 11,
+          "escalation/logs": 11,
+          "escalation/traces": 11
+        },
+        "edge_ms": {
+          "detector": 2697.6,
+          "controller": 0.4,
+          "mantis": 0.2,
+          "features": 0.2,
+          "projector": 90.8,
+          "quantize": 39.4
+        },
+        "healthy_s": 122,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i2_o3",
+        "episode": 8,
+        "case": {
+          "injection": 2,
+          "offset_step": 3,
+          "offset_s": 46.937,
+          "start_s": 1320.0,
+          "duration_s": 421.937,
+          "round_phase_ms": 15000,
+          "diagnosed": {
+            "32": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 422.939,
+        "faults": [
+          {
+            "service": 32,
+            "name": "ts-user-service",
+            "type": "network_loss",
+            "t_f_ms": 121937,
+            "end_ms": 721937,
+            "correct_ms": 225009,
+            "delay_s": 103.072
+          }
+        ],
+        "bytes": {
+          "routine": 5130,
+          "escalation": 162
+        },
+        "bytes_delivered": {
+          "routine": 5130,
+          "escalation": 162
+        },
+        "encoder_runs": {
+          "routine/metrics": 135,
+          "routine/logs": 135,
+          "routine/traces": 135,
+          "escalation/metrics": 3,
+          "escalation/logs": 3,
+          "escalation/traces": 3
+        },
+        "edge_ms": {
+          "detector": 1403.8,
+          "controller": 0.3,
+          "mantis": 0.2,
+          "features": 0.3,
+          "projector": 111.2,
+          "quantize": 46.2
+        },
+        "healthy_s": 122,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i3_o0",
+        "episode": 8,
+        "case": {
+          "injection": 3,
+          "offset_step": 0,
+          "offset_s": 11.838,
+          "start_s": 2055.0,
+          "duration_s": 401.838,
+          "round_phase_ms": 30000,
+          "diagnosed": {
+            "32": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 402.851,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "cpu_load",
+            "t_f_ms": 101838,
+            "end_ms": 701838,
+            "correct_ms": 240007,
+            "delay_s": 138.169
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "alarm": 17,
+          "escalation": 324
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 324,
+          "alarm": 17
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 6,
+          "escalation/logs": 6,
+          "escalation/traces": 6
+        },
+        "edge_ms": {
+          "detector": 2731.6,
+          "controller": 0.4,
+          "mantis": 0.2,
+          "features": 0.3,
+          "projector": 115.0,
+          "quantize": 50.6
+        },
+        "healthy_s": 102,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i3_o1",
+        "episode": 8,
+        "case": {
+          "injection": 3,
+          "offset_step": 1,
+          "offset_s": 26.838,
+          "start_s": 2055.0,
+          "duration_s": 401.838,
+          "round_phase_ms": 15000,
+          "diagnosed": {
+            "32": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 402.852,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "cpu_load",
+            "t_f_ms": 101838,
+            "end_ms": 701838,
+            "correct_ms": 225009,
+            "delay_s": 123.171
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "alarm": 17,
+          "escalation": 324
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 324,
+          "alarm": 17
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 6,
+          "escalation/logs": 6,
+          "escalation/traces": 6
+        },
+        "edge_ms": {
+          "detector": 2809.9,
+          "controller": 0.4,
+          "mantis": 0.2,
+          "features": 0.3,
+          "projector": 108.4,
+          "quantize": 47.1
+        },
+        "healthy_s": 102,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i3_o2",
+        "episode": 8,
+        "case": {
+          "injection": 3,
+          "offset_step": 2,
+          "offset_s": 41.838,
+          "start_s": 2055.0,
+          "duration_s": 401.838,
+          "round_phase_ms": 0,
+          "diagnosed": {
+            "32": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 402.851,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "cpu_load",
+            "t_f_ms": 101838,
+            "end_ms": 701838,
+            "correct_ms": 210008,
+            "delay_s": 108.17
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 486,
+          "alarm": 17
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 486,
+          "alarm": 17
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 9,
+          "escalation/logs": 9,
+          "escalation/traces": 9
+        },
+        "edge_ms": {
+          "controller": 0.5,
+          "mantis": 0.2,
+          "features": 0.3,
+          "projector": 125.5,
+          "quantize": 51.4,
+          "detector": 2105.7
+        },
+        "healthy_s": 102,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i3_o3",
+        "episode": 8,
+        "case": {
+          "injection": 3,
+          "offset_step": 3,
+          "offset_s": 56.838,
+          "start_s": 2055.0,
+          "duration_s": 401.838,
+          "round_phase_ms": 45000,
+          "diagnosed": {
+            "32": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 402.851,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "cpu_load",
+            "t_f_ms": 101838,
+            "end_ms": 701838,
+            "correct_ms": 120141,
+            "delay_s": 18.303
+          }
+        ],
+        "bytes": {
+          "routine": 5130,
+          "alarm": 17,
+          "escalation": 108
+        },
+        "bytes_delivered": {
+          "routine": 5130,
+          "alarm": 17,
+          "escalation": 108
+        },
+        "encoder_runs": {
+          "routine/metrics": 135,
+          "routine/logs": 135,
+          "routine/traces": 135,
+          "escalation/metrics": 2,
+          "escalation/logs": 2,
+          "escalation/traces": 2
+        },
+        "edge_ms": {
+          "detector": 2577.4,
+          "controller": 0.6,
+          "mantis": 0.3,
+          "features": 0.6,
+          "projector": 219.0,
+          "quantize": 96.5
+        },
+        "healthy_s": 102,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i4_o0",
+        "episode": 8,
+        "case": {
+          "injection": 4,
+          "offset_step": 0,
+          "offset_s": 6.223,
+          "start_s": 2760.0,
+          "duration_s": 411.223,
+          "round_phase_ms": 45000,
+          "diagnosed": {
+            "16": 1
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 412.232,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "network_delay",
+            "t_f_ms": 111223,
+            "end_ms": 711223,
+            "correct_ms": 135065,
+            "delay_s": 23.842
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 486
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 486
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 9,
+          "escalation/logs": 9,
+          "escalation/traces": 9
+        },
+        "edge_ms": {
+          "detector": 2698.4,
+          "controller": 0.6,
+          "mantis": 0.3,
+          "features": 0.5,
+          "projector": 188.7,
+          "quantize": 83.9
+        },
+        "healthy_s": 112,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i4_o1",
+        "episode": 8,
+        "case": {
+          "injection": 4,
+          "offset_step": 1,
+          "offset_s": 21.223,
+          "start_s": 2760.0,
+          "duration_s": 411.223,
+          "round_phase_ms": 30000,
+          "diagnosed": {
+            "16": 1
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 412.231,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "network_delay",
+            "t_f_ms": 111223,
+            "end_ms": 711223,
+            "correct_ms": 120080,
+            "delay_s": 8.857
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 324
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 324
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 6,
+          "escalation/logs": 6,
+          "escalation/traces": 6
+        },
+        "edge_ms": {
+          "detector": 2981.9,
+          "controller": 0.4,
+          "mantis": 0.2,
+          "features": 0.4,
+          "projector": 140.3,
+          "quantize": 61.2
+        },
+        "healthy_s": 112,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i4_o2",
+        "episode": 8,
+        "case": {
+          "injection": 4,
+          "offset_step": 2,
+          "offset_s": 36.223,
+          "start_s": 2760.0,
+          "duration_s": 411.223,
+          "round_phase_ms": 15000,
+          "diagnosed": {
+            "16": 1
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 412.23,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "network_delay",
+            "t_f_ms": 111223,
+            "end_ms": 711223,
+            "correct_ms": 120087,
+            "delay_s": 8.864
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 324
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 324
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 6,
+          "escalation/logs": 6,
+          "escalation/traces": 6
+        },
+        "edge_ms": {
+          "detector": 2589.4,
+          "controller": 0.5,
+          "mantis": 0.2,
+          "features": 0.4,
+          "projector": 141.4,
+          "quantize": 61.7
+        },
+        "healthy_s": 112,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i4_o3",
+        "episode": 8,
+        "case": {
+          "injection": 4,
+          "offset_step": 3,
+          "offset_s": 51.223,
+          "start_s": 2760.0,
+          "duration_s": 411.223,
+          "round_phase_ms": 0,
+          "diagnosed": {
+            "16": 1
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 412.23,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "network_delay",
+            "t_f_ms": 111223,
+            "end_ms": 711223,
+            "correct_ms": null,
+            "delay_s": null
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 486
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 486
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 9,
+          "escalation/logs": 9,
+          "escalation/traces": 9
+        },
+        "edge_ms": {
+          "controller": 0.9,
+          "mantis": 0.4,
+          "features": 0.6,
+          "projector": 240.6,
+          "quantize": 104.8,
+          "detector": 2946.6
+        },
+        "healthy_s": 112,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i5_o0",
+        "episode": 8,
+        "case": {
+          "injection": 5,
+          "offset_step": 0,
+          "offset_s": 10.67,
+          "start_s": 3480.0,
+          "duration_s": 415.67,
+          "round_phase_ms": 45000,
+          "diagnosed": {
+            "16": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 416.682,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "network_loss",
+            "t_f_ms": 115670,
+            "end_ms": 715670,
+            "correct_ms": null,
+            "delay_s": null
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 864
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 864
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 17,
+          "escalation/logs": 17,
+          "escalation/traces": 17
+        },
+        "edge_ms": {
+          "detector": 2438.6,
+          "controller": 0.5,
+          "mantis": 0.2,
+          "features": 0.4,
+          "projector": 144.1,
+          "quantize": 62.1
+        },
+        "healthy_s": 116,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i5_o1",
+        "episode": 8,
+        "case": {
+          "injection": 5,
+          "offset_step": 1,
+          "offset_s": 25.67,
+          "start_s": 3480.0,
+          "duration_s": 415.67,
+          "round_phase_ms": 30000,
+          "diagnosed": {
+            "16": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 416.682,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "network_loss",
+            "t_f_ms": 115670,
+            "end_ms": 715670,
+            "correct_ms": 285075,
+            "delay_s": 169.405
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 648
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 648
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 12,
+          "escalation/logs": 12,
+          "escalation/traces": 12
+        },
+        "edge_ms": {
+          "detector": 2805.7,
+          "controller": 0.6,
+          "mantis": 0.3,
+          "features": 0.6,
+          "projector": 192.6,
+          "quantize": 84.3
+        },
+        "healthy_s": 116,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i5_o2",
+        "episode": 8,
+        "case": {
+          "injection": 5,
+          "offset_step": 2,
+          "offset_s": 40.67,
+          "start_s": 3480.0,
+          "duration_s": 415.67,
+          "round_phase_ms": 15000,
+          "diagnosed": {
+            "16": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 416.681,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "network_loss",
+            "t_f_ms": 115670,
+            "end_ms": 715670,
+            "correct_ms": null,
+            "delay_s": null
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 486
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 486
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 9,
+          "escalation/logs": 9,
+          "escalation/traces": 9
+        },
+        "edge_ms": {
+          "detector": 2688.3,
+          "controller": 0.6,
+          "mantis": 0.3,
+          "features": 0.5,
+          "projector": 198.0,
+          "quantize": 89.6
+        },
+        "healthy_s": 116,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i5_o3",
+        "episode": 8,
+        "case": {
+          "injection": 5,
+          "offset_step": 3,
+          "offset_s": 55.67,
+          "start_s": 3480.0,
+          "duration_s": 415.67,
+          "round_phase_ms": 0,
+          "diagnosed": {
+            "16": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 416.682,
+        "faults": [
+          {
+            "service": 16,
+            "name": "ts-notification-service",
+            "type": "network_loss",
+            "t_f_ms": 115670,
+            "end_ms": 715670,
+            "correct_ms": null,
+            "delay_s": null
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 486
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 486
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 9,
+          "escalation/logs": 9,
+          "escalation/traces": 9
+        },
+        "edge_ms": {
+          "controller": 0.5,
+          "mantis": 0.3,
+          "features": 0.5,
+          "projector": 157.2,
+          "quantize": 70.9,
+          "detector": 2676.8
+        },
+        "healthy_s": 116,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i6_o0",
+        "episode": 8,
+        "case": {
+          "injection": 6,
+          "offset_step": 0,
+          "offset_s": 5.608,
+          "start_s": 4200.0,
+          "duration_s": 410.608,
+          "round_phase_ms": 45000,
+          "diagnosed": {
+            "16": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 411.614,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "cpu_load",
+            "t_f_ms": 110608,
+            "end_ms": 710608,
+            "correct_ms": 255007,
+            "delay_s": 144.399
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 324,
+          "alarm": 17
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "alarm": 17,
+          "escalation": 324
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 6,
+          "escalation/logs": 6,
+          "escalation/traces": 6
+        },
+        "edge_ms": {
+          "detector": 2157.7,
+          "controller": 0.7,
+          "mantis": 0.3,
+          "features": 0.3,
+          "projector": 151.8,
+          "quantize": 66.1
+        },
+        "healthy_s": 111,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i6_o1",
+        "episode": 8,
+        "case": {
+          "injection": 6,
+          "offset_step": 1,
+          "offset_s": 20.608,
+          "start_s": 4200.0,
+          "duration_s": 410.608,
+          "round_phase_ms": 30000,
+          "diagnosed": {
+            "16": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 411.615,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "cpu_load",
+            "t_f_ms": 110608,
+            "end_ms": 710608,
+            "correct_ms": 240011,
+            "delay_s": 129.403
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 324,
+          "alarm": 17
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 324,
+          "alarm": 17
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 6,
+          "escalation/logs": 6,
+          "escalation/traces": 6
+        },
+        "edge_ms": {
+          "detector": 2761.0,
+          "controller": 0.5,
+          "mantis": 0.2,
+          "features": 0.3,
+          "projector": 125.3,
+          "quantize": 54.6
+        },
+        "healthy_s": 111,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i6_o2",
+        "episode": 8,
+        "case": {
+          "injection": 6,
+          "offset_step": 2,
+          "offset_s": 35.608,
+          "start_s": 4200.0,
+          "duration_s": 410.608,
+          "round_phase_ms": 15000,
+          "diagnosed": {
+            "16": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 411.615,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "cpu_load",
+            "t_f_ms": 110608,
+            "end_ms": 710608,
+            "correct_ms": 225008,
+            "delay_s": 114.4
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 324,
+          "alarm": 17
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 324,
+          "alarm": 17
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 6,
+          "escalation/logs": 6,
+          "escalation/traces": 6
+        },
+        "edge_ms": {
+          "detector": 2096.1,
+          "controller": 0.5,
+          "mantis": 0.2,
+          "features": 0.4,
+          "projector": 161.7,
+          "quantize": 72.2
+        },
+        "healthy_s": 111,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i6_o3",
+        "episode": 8,
+        "case": {
+          "injection": 6,
+          "offset_step": 3,
+          "offset_s": 50.608,
+          "start_s": 4200.0,
+          "duration_s": 410.608,
+          "round_phase_ms": 0,
+          "diagnosed": {
+            "16": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 411.615,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "cpu_load",
+            "t_f_ms": 110608,
+            "end_ms": 710608,
+            "correct_ms": 135069,
+            "delay_s": 24.461
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 486,
+          "alarm": 17
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 486,
+          "alarm": 17
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 9,
+          "escalation/logs": 9,
+          "escalation/traces": 9
+        },
+        "edge_ms": {
+          "controller": 0.6,
+          "mantis": 0.3,
+          "features": 0.5,
+          "projector": 190.5,
+          "quantize": 85.1,
+          "detector": 2853.9
+        },
+        "healthy_s": 111,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i7_o0",
+        "episode": 8,
+        "case": {
+          "injection": 7,
+          "offset_step": 0,
+          "offset_s": 14.869,
+          "start_s": 4920.0,
+          "duration_s": 404.869,
+          "round_phase_ms": 30000,
+          "diagnosed": {
+            "15": 1
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 405.871,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "network_delay",
+            "t_f_ms": 104869,
+            "end_ms": 704869,
+            "correct_ms": 120077,
+            "delay_s": 15.208
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 324
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 324
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 6,
+          "escalation/logs": 6,
+          "escalation/traces": 6
+        },
+        "edge_ms": {
+          "detector": 1862.9,
+          "controller": 0.8,
+          "mantis": 0.3,
+          "features": 0.5,
+          "projector": 201.4,
+          "quantize": 86.6
+        },
+        "healthy_s": 105,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i7_o1",
+        "episode": 8,
+        "case": {
+          "injection": 7,
+          "offset_step": 1,
+          "offset_s": 29.869,
+          "start_s": 4920.0,
+          "duration_s": 404.869,
+          "round_phase_ms": 15000,
+          "diagnosed": {
+            "15": 1
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 405.871,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "network_delay",
+            "t_f_ms": 104869,
+            "end_ms": 704869,
+            "correct_ms": 225011,
+            "delay_s": 120.142
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 324
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 324
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 6,
+          "escalation/logs": 6,
+          "escalation/traces": 6
+        },
+        "edge_ms": {
+          "detector": 2533.0,
+          "controller": 0.6,
+          "mantis": 0.3,
+          "features": 0.5,
+          "projector": 202.7,
+          "quantize": 89.5
+        },
+        "healthy_s": 105,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i7_o2",
+        "episode": 8,
+        "case": {
+          "injection": 7,
+          "offset_step": 2,
+          "offset_s": 44.869,
+          "start_s": 4920.0,
+          "duration_s": 404.869,
+          "round_phase_ms": 0,
+          "diagnosed": {
+            "15": 1
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 405.871,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "network_delay",
+            "t_f_ms": 104869,
+            "end_ms": 704869,
+            "correct_ms": 105055,
+            "delay_s": 0.186
+          }
+        ],
+        "bytes": {
+          "routine": 5130,
+          "escalation": 162
+        },
+        "bytes_delivered": {
+          "routine": 5130,
+          "escalation": 162
+        },
+        "encoder_runs": {
+          "routine/metrics": 135,
+          "routine/logs": 135,
+          "routine/traces": 135,
+          "escalation/metrics": 3,
+          "escalation/logs": 3,
+          "escalation/traces": 3
+        },
+        "edge_ms": {
+          "controller": 0.7,
+          "mantis": 0.4,
+          "features": 0.7,
+          "projector": 260.8,
+          "quantize": 118.7,
+          "detector": 2668.9
+        },
+        "healthy_s": 105,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i7_o3",
+        "episode": 8,
+        "case": {
+          "injection": 7,
+          "offset_step": 3,
+          "offset_s": 59.869,
+          "start_s": 4920.0,
+          "duration_s": 404.869,
+          "round_phase_ms": 45000,
+          "diagnosed": {
+            "15": 1
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 405.87,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "network_delay",
+            "t_f_ms": 104869,
+            "end_ms": 704869,
+            "correct_ms": 135011,
+            "delay_s": 30.142
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 162
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 162
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 3,
+          "escalation/logs": 3,
+          "escalation/traces": 3
+        },
+        "edge_ms": {
+          "detector": 2809.8,
+          "controller": 0.5,
+          "mantis": 0.3,
+          "features": 0.6,
+          "projector": 197.2,
+          "quantize": 87.7
+        },
+        "healthy_s": 105,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i8_o0",
+        "episode": 8,
+        "case": {
+          "injection": 8,
+          "offset_step": 0,
+          "offset_s": 4.353,
+          "start_s": 5625.0,
+          "duration_s": 424.353,
+          "round_phase_ms": 0,
+          "diagnosed": {
+            "15": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 425.359,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "network_loss",
+            "t_f_ms": 124353,
+            "end_ms": 724353,
+            "correct_ms": 210013,
+            "delay_s": 85.66
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 324
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 324
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 6,
+          "escalation/logs": 6,
+          "escalation/traces": 6
+        },
+        "edge_ms": {
+          "controller": 0.6,
+          "mantis": 0.4,
+          "features": 0.6,
+          "projector": 246.6,
+          "quantize": 108.2,
+          "detector": 2661.5
+        },
+        "healthy_s": 125,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i8_o1",
+        "episode": 8,
+        "case": {
+          "injection": 8,
+          "offset_step": 1,
+          "offset_s": 19.353,
+          "start_s": 5625.0,
+          "duration_s": 424.353,
+          "round_phase_ms": 45000,
+          "diagnosed": {
+            "15": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 425.359,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "network_loss",
+            "t_f_ms": 124353,
+            "end_ms": 724353,
+            "correct_ms": 255014,
+            "delay_s": 130.661
+          }
+        ],
+        "bytes": {
+          "routine": 3078,
+          "escalation": 486
+        },
+        "bytes_delivered": {
+          "routine": 3078,
+          "escalation": 486
+        },
+        "encoder_runs": {
+          "routine/metrics": 81,
+          "routine/logs": 81,
+          "routine/traces": 81,
+          "escalation/metrics": 9,
+          "escalation/logs": 9,
+          "escalation/traces": 9
+        },
+        "edge_ms": {
+          "detector": 2607.0,
+          "controller": 0.4,
+          "mantis": 0.2,
+          "features": 0.4,
+          "projector": 139.3,
+          "quantize": 60.3
+        },
+        "healthy_s": 125,
+        "healthy_escalations": {},
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i8_o2",
+        "episode": 8,
+        "case": {
+          "injection": 8,
+          "offset_step": 2,
+          "offset_s": 34.353,
+          "start_s": 5625.0,
+          "duration_s": 424.353,
+          "round_phase_ms": 30000,
+          "diagnosed": {
+            "15": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 425.36,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "network_loss",
+            "t_f_ms": 124353,
+            "end_ms": 724353,
+            "correct_ms": null,
+            "delay_s": null
+          }
+        ],
+        "bytes": {
+          "routine": 4104,
+          "escalation": 432
+        },
+        "bytes_delivered": {
+          "routine": 4104,
+          "escalation": 432
+        },
+        "encoder_runs": {
+          "routine/metrics": 108,
+          "routine/logs": 108,
+          "routine/traces": 108,
+          "escalation/metrics": 8,
+          "escalation/logs": 8,
+          "escalation/traces": 8
+        },
+        "edge_ms": {
+          "detector": 3159.2,
+          "controller": 0.7,
+          "mantis": 0.3,
+          "features": 0.6,
+          "projector": 214.6,
+          "quantize": 97.9
+        },
+        "healthy_s": 125,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      },
+      {
+        "run": "runs/arms/fixed_suspects/test/e8_i8_o3",
+        "episode": 8,
+        "case": {
+          "injection": 8,
+          "offset_step": 3,
+          "offset_s": 49.353,
+          "start_s": 5625.0,
+          "duration_s": 424.353,
+          "round_phase_ms": 15000,
+          "diagnosed": {
+            "15": 2
+          }
+        },
+        "switch": "fixed_suspects",
+        "rate_bytes_per_s": 30000,
+        "routine_interval_s": 60,
+        "duration_s": 425.359,
+        "faults": [
+          {
+            "service": 15,
+            "name": "ts-inside-payment-service",
+            "type": "network_loss",
+            "t_f_ms": 124353,
+            "end_ms": 724353,
+            "correct_ms": 225008,
+            "delay_s": 100.655
+          }
+        ],
+        "bytes": {
+          "routine": 5130,
+          "escalation": 162
+        },
+        "bytes_delivered": {
+          "routine": 5130,
+          "escalation": 162
+        },
+        "encoder_runs": {
+          "routine/metrics": 135,
+          "routine/logs": 135,
+          "routine/traces": 135,
+          "escalation/metrics": 3,
+          "escalation/logs": 3,
+          "escalation/traces": 3
+        },
+        "edge_ms": {
+          "detector": 2906.3,
+          "controller": 0.7,
+          "mantis": 0.5,
+          "features": 0.8,
+          "projector": 293.1,
+          "quantize": 132.1
+        },
+        "healthy_s": 125,
+        "healthy_escalations": {
+          "round": 1
+        },
+        "counters_match": {
+          "edge0": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge1": {
+            "bytes": true,
+            "encoder_runs": true
+          },
+          "edge2": {
+            "bytes": true,
+            "encoder_runs": true
+          }
+        }
+      }
+    ],
+    "faults": 32,
+    "success_rate": 0.84375,
+    "median_delay_s": 88.071,
+    "bytes": {
+      "routine": 121068,
+      "escalation": 12132,
+      "alarm": 136
+    },
+    "bytes_delivered": {
+      "routine": 121068,
+      "escalation": 12132,
+      "alarm": 136
+    },
+    "encoder_runs": {
+      "routine/metrics": 3186,
+      "routine/logs": 3186,
+      "routine/traces": 3186,
+      "escalation/metrics": 227,
+      "escalation/logs": 227,
+      "escalation/traces": 227
+    },
+    "edge_ms": {
+      "detector": 79772.8,
+      "controller": 17.3,
+      "mantis": 8.4,
+      "features": 14.2,
+      "projector": 5373.9,
+      "quantize": 2366.3
+    },
+    "healthy_escalations_per_hour": {
+      "round": 15.07
+    },
+    "counters_match": true
+  }
+}

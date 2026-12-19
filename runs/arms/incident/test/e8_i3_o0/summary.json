@@ -1,0 +1,683 @@
+{
+  "switch": null,
+  "switch_check": {
+    "levels_sent": {
+      "escalation": [
+        [
+          8,
+          2
+        ]
+      ],
+      "routine": [
+        [
+          8,
+          2
+        ]
+      ]
+    },
+    "alarms_ignored_by_switch": 0,
+    "escalation_entries": {
+      "alarm": 0,
+      "round": 1
+    },
+    "escalation_widen": 1,
+    "requested_modalities": [
+      0,
+      1,
+      2
+    ],
+    "requested_service_sets": 2
+  },
+  "rounds": 4,
+  "rounds_paused": 1,
+  "diagnoses": 8,
+  "replies": 12,
+  "late_replies": 0,
+  "escalations": [
+    {
+      "t_ms": 120012,
+      "trigger": "round",
+      "suspects": [
+        14
+      ]
+    }
+  ],
+  "escalation_exits": [
+    {
+      "t_ms": 156441,
+      "reason": "stable"
+    }
+  ],
+  "escalation_requests": 7,
+  "escalation_replies": 7,
+  "late_escalation_replies": 0,
+  "alarms": 1,
+  "local_checks": 69,
+  "over_share": 0,
+  "bytes": {
+    "edge0": {
+      "sent": 1115,
+      "relayed": 1115,
+      "received": 1115
+    },
+    "edge1": {
+      "sent": 1152,
+      "relayed": 1152,
+      "received": 1152
+    },
+    "edge2": {
+      "sent": 936,
+      "relayed": 936,
+      "received": 936
+    }
+  },
+  "bytes_consistent": true,
+  "max_measured_over_capacity": 0.9999999999999435,
+  "round_drains": [
+    {
+      "round": 1,
+      "bytes": 1026,
+      "seconds": 0.067,
+      "capacity_bytes": 2010,
+      "utilization": 0.51
+    },
+    {
+      "round": 3,
+      "bytes": 594,
+      "seconds": 29.761,
+      "capacity_bytes": 595,
+      "utilization": 0.998
+    },
+    {
+      "round": 4,
+      "bytes": 594,
+      "seconds": 29.755,
+      "capacity_bytes": 595,
+      "utilization": 0.998
+    },
+    {
+      "round": 5,
+      "bytes": 594,
+      "seconds": 29.769,
+      "capacity_bytes": 595,
+      "utilization": 0.998
+    }
+  ],
+  "throughput": [
+    {
+      "t_s": 90,
+      "bytes": 1026,
+      "capacity": 30000
+    },
+    {
+      "t_s": 120,
+      "bytes": 19,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 121,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 122,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 123,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 124,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 125,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 126,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 127,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 128,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 129,
+      "bytes": 0,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 135,
+      "bytes": 1,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 136,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 137,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 138,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 139,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 140,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 141,
+      "bytes": 7,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 150,
+      "bytes": 1,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 151,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 152,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 153,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 154,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 155,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 156,
+      "bytes": 7,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 210,
+      "bytes": 19,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 211,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 212,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 213,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 214,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 215,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 216,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 217,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 218,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 219,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 220,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 221,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 222,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 223,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 224,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 225,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 226,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 227,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 228,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 229,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 230,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 231,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 232,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 233,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 234,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 235,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 236,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 237,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 238,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 239,
+      "bytes": 15,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 270,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 271,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 272,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 273,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 274,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 275,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 276,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 277,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 278,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 279,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 280,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 281,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 282,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 283,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 284,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 285,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 286,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 287,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 288,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 289,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 290,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 291,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 292,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 293,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 294,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 295,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 296,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 297,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 298,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 299,
+      "bytes": 15,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 330,
+      "bytes": 19,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 331,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 332,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 333,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 334,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 335,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 336,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 337,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 338,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 339,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 340,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 341,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 342,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 343,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 344,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 345,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 346,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 347,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 348,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 349,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 350,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 351,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 352,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 353,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 354,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 355,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 356,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 357,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 358,
+      "bytes": 20,
+      "capacity": 20.00000000000113
+    },
+    {
+      "t_s": 359,
+      "bytes": 15,
+      "capacity": 20.00000000000113
+    }
+  ]
+}

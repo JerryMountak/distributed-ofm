@@ -1,0 +1,85 @@
+{
+  "stride_s": 15,
+  "window_s": 60,
+  "train_episodes": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10,
+    12,
+    15,
+    16
+  ],
+  "scope_episodes": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "in_scope_fault_types": [
+    "cpu_load"
+  ],
+  "scope_best_auroc": {
+    "cpu_load": 0.9999997547478667,
+    "network_delay": 0.6889347565000494,
+    "network_loss": 0.6704628178232096
+  },
+  "feature_config": {
+    "mode": "rolling+global",
+    "rolling_n": 40,
+    "warmup": 12,
+    "floor_frac": 0.1
+  },
+  "alarm_config": {
+    "hi_percentile": 95.0,
+    "lo_percentile": 80.0,
+    "k": 2,
+    "n": 3,
+    "alpha": 1.0,
+    "hi_floor": 0.5,
+    "lo_floor": 0.25
+  },
+  "alarm_selection": {
+    "cap_per_1000_all_normal_ticks": 12.5,
+    "cap_met": true,
+    "selected_metrics": {
+      "periods": 21,
+      "lenient": 21,
+      "strict": 21,
+      "ttfa_mean_ticks": 1.0,
+      "all_normal_false_per_1000": 1.1198208286674132
+    }
+  },
+  "false_alarm_cap_per_hour": 3.0,
+  "validation": {
+    "episodes": [
+      11,
+      13,
+      14,
+      17
+    ],
+    "in_scope_periods": 9,
+    "detected_lenient": 9,
+    "detected_strict": 9,
+    "first_alarm_mean_s": 15.0,
+    "false_alarm_ticks_per_hour_all_normal": 0.7511737089201878,
+    "healthy_service_windows_declared": 0.0,
+    "healthy_service_windows": 47802,
+    "faulty_service_windows_missed": 0.023255813953488372,
+    "faulty_service_windows": 387
+  },
+  "trained_at": "2026-12-03T08:47:33.662246+00:00"
+}

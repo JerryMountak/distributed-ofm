@@ -1,0 +1,20 @@
+{
+  "_comment": "Training of the edge projector and cloud model. Sampling probabilities and optimiser settings are fixed defaults, not tuned; selection rule in scripts/train_dofm.py.",
+  "cache": "data/features/eadro_dofm_ws60_s15.pt",
+  "reference_checkpoint": "results/ofm_reference.pt",
+  "reference_cache": "data/features/eadro_trimodal_seed42_ws60_s15.pt",
+  "output": "results/dofm_model.pt",
+  "table": "results/dofm_validation.json",
+  "routine_interval_s": 60,
+  "seed": 42,
+  "threads": 8,
+  "epochs": 40,
+  "patience": 8,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "dropout": 0.1,
+  "stale_probability": 0.3,
+  "metrics_only_probability": 0.25,
+  "item_drop_probability": 0.1
+}

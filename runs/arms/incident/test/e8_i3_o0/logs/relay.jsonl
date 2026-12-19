@@ -1,0 +1,35 @@
+{"t_ms": -16236, "process": "relay", "event": "connected", "role": "cloud", "node": 0}
+{"t_ms": -15993, "process": "relay", "event": "connected", "role": "edge", "node": 0}
+{"t_ms": -15837, "process": "relay", "event": "connected", "role": "edge", "node": 1}
+{"t_ms": -15664, "process": "relay", "event": "connected", "role": "edge", "node": 2}
+{"t_ms": 90006, "process": "relay", "event": "downlink", "kind": "RoundRequest", "nodes": [0, 1, 2], "bytes": 41}
+{"t_ms": 90041, "process": "relay", "event": "uplink", "node": 1, "kind": "routine", "bytes": 342, "enqueued_ms": 90028, "start_ms": 90028, "end_ms": 90039}
+{"t_ms": 90053, "process": "relay", "event": "uplink", "node": 0, "kind": "routine", "bytes": 342, "enqueued_ms": 90030, "start_ms": 90041, "end_ms": 90052}
+{"t_ms": 90065, "process": "relay", "event": "uplink", "node": 2, "kind": "routine", "bytes": 342, "enqueued_ms": 90030, "start_ms": 90053, "end_ms": 90064}
+{"t_ms": 120020, "process": "relay", "event": "downlink", "kind": "EscalationRequest", "nodes": [1], "bytes": 41}
+{"t_ms": 120913, "process": "relay", "event": "uplink", "node": 0, "kind": "alarm", "bytes": 17, "enqueued_ms": 120062, "start_ms": 120062, "end_ms": 120912}
+{"t_ms": 120922, "process": "relay", "event": "downlink", "kind": "EscalationRequest", "nodes": [0], "bytes": 41}
+{"t_ms": 120925, "process": "relay", "event": "downlink", "kind": "EscalationRequest", "nodes": [1], "bytes": 41}
+{"t_ms": 123616, "process": "relay", "event": "uplink", "node": 1, "kind": "escalation", "bytes": 54, "enqueued_ms": 120065, "start_ms": 120913, "end_ms": 123613}
+{"t_ms": 126319, "process": "relay", "event": "uplink", "node": 0, "kind": "escalation", "bytes": 54, "enqueued_ms": 120928, "start_ms": 123616, "end_ms": 126316}
+{"t_ms": 129021, "process": "relay", "event": "uplink", "node": 1, "kind": "escalation", "bytes": 54, "enqueued_ms": 120931, "start_ms": 126319, "end_ms": 129019}
+{"t_ms": 135922, "process": "relay", "event": "downlink", "kind": "EscalationRequest", "nodes": [0], "bytes": 41}
+{"t_ms": 135923, "process": "relay", "event": "downlink", "kind": "EscalationRequest", "nodes": [1], "bytes": 41}
+{"t_ms": 138631, "process": "relay", "event": "uplink", "node": 0, "kind": "escalation", "bytes": 54, "enqueued_ms": 135929, "start_ms": 135929, "end_ms": 138629}
+{"t_ms": 141334, "process": "relay", "event": "uplink", "node": 1, "kind": "escalation", "bytes": 54, "enqueued_ms": 135929, "start_ms": 138632, "end_ms": 141332}
+{"t_ms": 150931, "process": "relay", "event": "downlink", "kind": "EscalationRequest", "nodes": [0], "bytes": 41}
+{"t_ms": 150932, "process": "relay", "event": "downlink", "kind": "EscalationRequest", "nodes": [1], "bytes": 41}
+{"t_ms": 153640, "process": "relay", "event": "uplink", "node": 1, "kind": "escalation", "bytes": 54, "enqueued_ms": 150937, "start_ms": 150937, "end_ms": 153637}
+{"t_ms": 156343, "process": "relay", "event": "uplink", "node": 0, "kind": "escalation", "bytes": 54, "enqueued_ms": 150937, "start_ms": 153640, "end_ms": 156340}
+{"t_ms": 210013, "process": "relay", "event": "downlink", "kind": "RoundRequest", "nodes": [0, 1, 2], "bytes": 41}
+{"t_ms": 219939, "process": "relay", "event": "uplink", "node": 0, "kind": "routine", "bytes": 198, "enqueued_ms": 210029, "start_ms": 210029, "end_ms": 219929}
+{"t_ms": 229849, "process": "relay", "event": "uplink", "node": 2, "kind": "routine", "bytes": 198, "enqueued_ms": 210030, "start_ms": 219939, "end_ms": 229839}
+{"t_ms": 239759, "process": "relay", "event": "uplink", "node": 1, "kind": "routine", "bytes": 198, "enqueued_ms": 210030, "start_ms": 229849, "end_ms": 239749}
+{"t_ms": 270006, "process": "relay", "event": "downlink", "kind": "RoundRequest", "nodes": [0, 1, 2], "bytes": 41}
+{"t_ms": 279933, "process": "relay", "event": "uplink", "node": 2, "kind": "routine", "bytes": 198, "enqueued_ms": 270024, "start_ms": 270024, "end_ms": 279924}
+{"t_ms": 289843, "process": "relay", "event": "uplink", "node": 1, "kind": "routine", "bytes": 198, "enqueued_ms": 270024, "start_ms": 279933, "end_ms": 289833}
+{"t_ms": 299753, "process": "relay", "event": "uplink", "node": 0, "kind": "routine", "bytes": 198, "enqueued_ms": 270025, "start_ms": 289843, "end_ms": 299743}
+{"t_ms": 330014, "process": "relay", "event": "downlink", "kind": "RoundRequest", "nodes": [0, 1, 2], "bytes": 41}
+{"t_ms": 339946, "process": "relay", "event": "uplink", "node": 1, "kind": "routine", "bytes": 198, "enqueued_ms": 330036, "start_ms": 330036, "end_ms": 339936}
+{"t_ms": 349856, "process": "relay", "event": "uplink", "node": 0, "kind": "routine", "bytes": 198, "enqueued_ms": 330037, "start_ms": 339946, "end_ms": 349846}
+{"t_ms": 359766, "process": "relay", "event": "uplink", "node": 2, "kind": "routine", "bytes": 198, "enqueued_ms": 330037, "start_ms": 349856, "end_ms": 359756}
